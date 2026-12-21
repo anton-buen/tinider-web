@@ -1,0 +1,42 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    background-color: #f3ead8;
+    color: #382f27;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.safe-shell {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Ensure Leaflet panes stay inside z-index bounds below modals/toasts */
+.walkcard-leaflet-container .leaflet-pane,
+.walkcard-leaflet-container .leaflet-top,
+.walkcard-leaflet-container .leaflet-bottom {
+  z-index: 10 !important;
+}
+
+.walkcard-leaflet-container .leaflet-control-attribution {
+  font-size: 9px !important;
+  background: rgba(255, 248, 233, 0.85) !important;
+  color: #382f27 !important;
+  padding: 1px 5px !important;
+  border-top-left-radius: 6px;
+}
