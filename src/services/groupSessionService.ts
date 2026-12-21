@@ -2,6 +2,7 @@ import { rankVotes, resolveWinningSpot, type VotesBySpot } from '../controllers/
 import { ensureSignedIn, requireSupabaseClient } from '../lib/supabase';
 import type { FoodSpot, GroupRoomState, GroupSession, SwipeDirection } from '../types/tinider';
 import { withTimeout } from '../utils/network';
+import { loadBundledFoodSpots } from './foodSpotRepo';
 
 export const MIN_PARTICIPANTS = 2;
 export const MAX_PARTICIPANTS = 8;
@@ -276,7 +277,9 @@ export function subscribeGroupResults(params: {
       // 1. If room is already completed with a result_spot_id, resolve immediately
       if (room.status === 'completed' && room.result_spot_id) {
         const directWinner =
-          sessionDeck.find((spot) => spot.id === room.result_spot_id) ?? sessionDeck[0];
+          sessionDeck.find((spot) => spot.id === room.result_spot_id) ??
+          loadBundledFoodSpots().find((spot) => spot.id === room.result_spot_id) ??
+          sessionDeck[0];
         if (directWinner && !cancelled && !resolved) {
           resolved = true;
           onWinner(directWinner);

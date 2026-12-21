@@ -5,7 +5,7 @@ import { resolveFoodSpotImageUrl } from '../utils/foodImageLookup';
 import { withTimeout } from '../utils/network';
 import { SPOT_COORDINATES } from '../utils/ustCoordinates';
 
-export const FOOD_SPOTS_CACHE_KEY = 'tinider_food_spots_cache_v1';
+export const FOOD_SPOTS_CACHE_KEY = 'tinider_food_spots_cache_v3';
 
 interface SupabaseFoodSpotRow {
   id: string;
@@ -42,7 +42,32 @@ interface BundledFoodSpotRaw {
   popular_items: string[];
   operating_hours: string;
   tags: string[];
+  image_url?: string | null;
 }
+
+const BUNDLED_SPOTS_RAW =
+  (bundledDataset as { food_spots: BundledFoodSpotRaw[] }).food_spots ?? [];
+
+const BUNDLED_BY_ID: Record<string, BundledFoodSpotRaw> = {};
+const BUNDLED_IMAGE_BY_ID: Record<string, string> = {};
+for (const item of BUNDLED_SPOTS_RAW) {
+  if (item.id) {
+    const upper = item.id.toUpperCase();
+    BUNDLED_BY_ID[upper] = item;
+    if (item.image_url) {
+      BUNDLED_IMAGE_BY_ID[upper] = item.image_url;
+    }
+  }
+}
+
+const GENERIC_OSM_SUBTITLES = new Set([
+  'Value Rice Meal',
+  'House Specialty Meal',
+  'Group Sharing Platter',
+  'Silog Meal',
+  'Iced Spanish Latte',
+  'Signature Milk Tea',
+]);
 
 function toStringArray(value: unknown): string[] {
   if (Array.isArray(value)) {
@@ -52,13 +77,40 @@ function toStringArray(value: unknown): string[] {
 }
 
 function enrichSpot(spot: FoodSpot): FoodSpot {
-  const fallbackCoords = SPOT_COORDINATES[spot.id.toUpperCase()];
+  const idUpper = spot.id.toUpperCase();
+  const bundled = BUNDLED_BY_ID[idUpper];
+  const fallbackCoords = SPOT_COORDINATES[idUpper];
   const hasValidLat = typeof spot.latitude === 'number' && Number.isFinite(spot.latitude);
   const hasValidLng = typeof spot.longitude === 'number' && Number.isFinite(spot.longitude);
 
+  const isOsmSpot = /^UST-FS-(\d+)$/.test(idUpper) && Number(idUpper.slice(7)) >= 76;
+  const resolvedLiveImage = resolveFoodSpotImageUrl(spot.id, spot.imageUrl);
+  const bundledImage = BUNDLED_IMAGE_BY_ID[idUpper] ?? null;
+
+  // For OSM spots whose live DB row is either unset or still pointing at an older /images/cuisines/*
+  // category preview, prefer the latest aligned bundled mapping so fixes take effect immediately.
+  const effectiveImageUrl =
+    isOsmSpot && bundledImage && (!resolvedLiveImage || resolvedLiveImage.startsWith('/images/cuisines/'))
+      ? bundledImage
+      : (resolvedLiveImage ?? bundledImage ?? null);
+
+  const effectivePopularItems =
+    isOsmSpot &&
+    bundled?.popular_items?.length &&
+    (spot.popularItems.length === 0 || GENERIC_OSM_SUBTITLES.has(spot.popularItems[0]))
+      ? bundled.popular_items
+      : spot.popularItems;
+
+  const effectiveName =
+    idUpper === 'UST-FS-134' && spot.name.includes(';') && bundled?.name
+      ? bundled.name
+      : spot.name;
+
   return {
     ...spot,
-    imageUrl: resolveFoodSpotImageUrl(spot.id, spot.imageUrl),
+    name: effectiveName,
+    popularItems: effectivePopularItems,
+    imageUrl: effectiveImageUrl,
     latitude: hasValidLat ? spot.latitude : (fallbackCoords?.lat ?? null),
     longitude: hasValidLng ? spot.longitude : (fallbackCoords?.lng ?? null),
   };
@@ -97,8 +149,7 @@ function mapSupabaseRow(row: SupabaseFoodSpotRow): FoodSpot {
 }
 
 export function loadBundledFoodSpots(): FoodSpot[] {
-  const rawList = (bundledDataset as { food_spots: BundledFoodSpotRaw[] }).food_spots ?? [];
-  const mapped: FoodSpot[] = rawList.map((item) => ({
+  const mapped: FoodSpot[] = BUNDLED_SPOTS_RAW.map((item) => ({
     id: item.id,
     name: item.name,
     streetAddress: item.street_address,
@@ -113,7 +164,7 @@ export function loadBundledFoodSpots(): FoodSpot[] {
     popularItems: toStringArray(item.popular_items),
     operatingHours: item.operating_hours,
     tags: toStringArray(item.tags),
-    imageUrl: resolveFoodSpotImageUrl(item.id),
+    imageUrl: resolveFoodSpotImageUrl(item.id, item.image_url),
     latitude: SPOT_COORDINATES[item.id.toUpperCase()]?.lat ?? null,
     longitude: SPOT_COORDINATES[item.id.toUpperCase()]?.lng ?? null,
   }));
@@ -139,9 +190,14 @@ function readLocalCache(): FoodSpot[] | null {
 function writeLocalCache(spots: FoodSpot[]): void {
   try {
     localStorage.setItem(FOOD_SPOTS_CACHE_KEY, JSON.stringify(spots));
+    localStorage.setItem('tinider_food_spots_cache_v1', JSON.stringify(spots));
   } catch {
     // Ignore storage quota errors cleanly
   }
+}
+
+export function getInstantCachedFoodSpots(): FoodSpot[] | null {
+  return readLocalCache();
 }
 
 export interface FoodSpotsLoadResult {
@@ -149,35 +205,40 @@ export interface FoodSpotsLoadResult {
   source: 'supabase' | 'cache' | 'bundled';
 }
 
-/**
- * 3-Tier Offline-Resilient FoodSpot Repository:
- * 1. Supabase `public.food_spots` (`is_active = true`, 8s timeout) -> caches to localStorage if > 0 rows
- * 2. `localStorage` (`tinider_food_spots_cache_v1`) if offline, timed out, or DB unseeded (0 rows)
- * 3. Bundled `src/data/food_dataset.json` emergency fallback
- */
-export async function fetchFoodSpots(): Promise<FoodSpotsLoadResult> {
+async function fetchActiveSupabaseSpots(): Promise<FoodSpot[] | null> {
   const isOnline = typeof navigator === 'undefined' ? true : navigator.onLine;
+  if (!supabase || !isOnline) return null;
 
-  if (supabase && isOnline) {
-    try {
-      const { data, error } = await withTimeout(
-        supabase
-          .from('food_spots')
-          .select(
-            'id, name, street_address, nearest_gate, walking_time_minutes, cuisine_type, price_min, price_max, average_meal, popular_items, operating_hours, tags, image_url, latitude, longitude, is_active, updated_at'
-          )
-          .eq('is_active', true)
-          .order('id', { ascending: true })
-      );
+  try {
+    const { data, error } = await withTimeout(
+      supabase
+        .from('food_spots')
+        .select(
+          'id, name, street_address, nearest_gate, walking_time_minutes, cuisine_type, price_min, price_max, average_meal, popular_items, operating_hours, tags, image_url, latitude, longitude, is_active, updated_at'
+        )
+        .eq('is_active', true)
+        .order('id', { ascending: true })
+    );
 
-      if (!error && Array.isArray(data) && data.length > 0) {
-        const spots = deduplicateSpots((data as SupabaseFoodSpotRow[]).map(mapSupabaseRow));
-        writeLocalCache(spots);
-        return { spots, source: 'supabase' };
-      }
-    } catch {
-      // Fall through to Tier 2 cache on timeout or network failure
+    if (!error && Array.isArray(data) && data.length > 0) {
+      const spots = deduplicateSpots((data as SupabaseFoodSpotRow[]).map(mapSupabaseRow));
+      writeLocalCache(spots);
+      return spots;
     }
+  } catch {
+    // Fall through on timeout/offline
+  }
+  return null;
+}
+
+export function revalidateFoodSpotsInBackground(): void {
+  void fetchActiveSupabaseSpots();
+}
+
+export async function fetchFoodSpots(): Promise<FoodSpotsLoadResult> {
+  const liveSpots = await fetchActiveSupabaseSpots();
+  if (liveSpots && liveSpots.length > 0) {
+    return { spots: liveSpots, source: 'supabase' };
   }
 
   const cached = readLocalCache();

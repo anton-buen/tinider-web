@@ -1,5 +1,42 @@
-import React from 'react';
-import { ArrowLeft } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { ArrowLeft, Volume2, VolumeX } from 'lucide-react';
+import {
+  isSfxMuted,
+  playTap,
+  subscribeSfxMuted,
+  toggleSfxMuted,
+} from '../lib/soundEffects';
+
+export function useSfxMuted(): boolean {
+  const [muted, setMuted] = useState<boolean>(() => isSfxMuted());
+
+  useEffect(() => {
+    return subscribeSfxMuted(setMuted);
+  }, []);
+
+  return muted;
+}
+
+export const SfxMuteToggleButton: React.FC<{ className?: string; compact?: boolean }> = ({
+  className = '',
+  compact = false,
+}) => {
+  const muted = useSfxMuted();
+
+  return (
+    <button
+      type="button"
+      onClick={() => toggleSfxMuted()}
+      aria-label={muted ? 'Unmute sound effects' : 'Mute sound effects'}
+      title={muted ? 'Sound muted (click to unmute)' : 'Sound on (click to mute)'}
+      className={`inline-flex items-center justify-center rounded-full border-2 border-[#382F27] transition-all active:translate-y-[1px] cursor-pointer shrink-0 ${
+        muted ? 'bg-[#E8E0D2] text-[#796D61]' : 'bg-[#FFF8E9] text-[#382F27] hover:bg-[#FFD84D]/40'
+      } ${compact ? 'w-[34px] h-[34px]' : 'w-[40px] h-[40px] shadow-[0_3px_0_#382F27]'} ${className}`}
+    >
+      {muted ? <VolumeX size={compact ? 16 : 18} strokeWidth={2.5} /> : <Volume2 size={compact ? 16 : 18} strokeWidth={2.5} />}
+    </button>
+  );
+};
 
 interface TiniderBackButtonProps {
   onClick: () => void;
@@ -14,10 +51,13 @@ export const TiniderBackButton: React.FC<TiniderBackButtonProps> = ({
     <button
       type="button"
       aria-label={label}
-      onClick={onClick}
-      className="w-[58px] h-[58px] shrink-0 rounded-full bg-[#FFF8E9] border-[3px] border-[#382F27] shadow-[0_5px_0_#382F27] flex items-center justify-center text-[#382F27] transition-transform active:translate-y-[2px] active:shadow-[0_3px_0_#382F27] cursor-pointer"
+      onClick={() => {
+        playTap();
+        onClick();
+      }}
+      className="w-12 h-12 md:w-[52px] md:h-[52px] shrink-0 rounded-full bg-[#FFF8E9] border-[3px] border-[#382F27] shadow-[0_4px_0_#382F27] flex items-center justify-center text-[#382F27] transition-all hover:-translate-y-[1px] active:translate-y-[2px] active:shadow-[0_2px_0_#382F27] cursor-pointer"
     >
-      <ArrowLeft size={30} strokeWidth={2.6} />
+      <ArrowLeft size={24} strokeWidth={2.7} />
     </button>
   );
 };
@@ -27,6 +67,7 @@ interface TiniderPrimaryButtonProps {
   onClick?: () => void;
   disabled?: boolean;
   type?: 'button' | 'submit';
+  pressed?: boolean;
 }
 
 export const TiniderPrimaryButton: React.FC<TiniderPrimaryButtonProps> = ({
@@ -34,15 +75,16 @@ export const TiniderPrimaryButton: React.FC<TiniderPrimaryButtonProps> = ({
   onClick,
   disabled = false,
   type = 'button',
+  pressed = false,
 }) => {
-  const isEnabled = Boolean(onClick) && !disabled;
+  const isEnabled = (Boolean(onClick) || type === 'submit') && !disabled;
 
   if (!isEnabled) {
     return (
       <button
         type={type}
         disabled
-        className="w-full h-[66px] rounded-[18px] bg-[#FFE6A8] text-[#8A8068] border-[3px] border-[#BEB79E] font-black text-[20px] flex items-center justify-center cursor-not-allowed"
+        className="w-full h-[64px] rounded-[18px] bg-[#FFE6A8] text-[#8A8068] border-[3px] border-[#BEB79E] font-black text-[20px] flex items-center justify-center cursor-not-allowed"
       >
         {label}
       </button>
@@ -50,20 +92,24 @@ export const TiniderPrimaryButton: React.FC<TiniderPrimaryButtonProps> = ({
   }
 
   return (
-    <div className="relative w-full h-[66px]">
-      {/* Bottom #382F27 depth accent bar */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-[2px] bottom-0 h-[12px] rounded-b-[18px] bg-[#382F27]"
-      />
-      <button
-        type={type}
-        onClick={onClick}
-        className="relative w-full h-[61px] rounded-[18px] bg-[#FFD84D] text-[#382F27] border-[3px] border-[#FFF8E9] font-black text-[20px] flex items-center justify-center transition-transform active:translate-y-[3px] cursor-pointer"
-      >
-        {label}
-      </button>
-    </div>
+    <button
+      type={type}
+      onClick={
+        onClick
+          ? () => {
+              playTap();
+              onClick();
+            }
+          : undefined
+      }
+      className={`w-full h-[62px] rounded-[18px] bg-[#FFD84D] text-[#382F27] border-[3px] border-[#382F27] font-black text-[20px] flex items-center justify-center transition-all cursor-pointer ${
+        pressed
+          ? 'translate-y-[3px] shadow-[0_2px_0_#382F27]'
+          : 'shadow-[0_5px_0_#382F27] hover:-translate-y-[1px] hover:shadow-[0_6px_0_#382F27] active:translate-y-[3px] active:shadow-[0_2px_0_#382F27]'
+      }`}
+    >
+      {label}
+    </button>
   );
 };
 
@@ -73,8 +119,8 @@ interface TiniderContextPillProps {
 
 export const TiniderContextPill: React.FC<TiniderContextPillProps> = ({ label }) => {
   return (
-    <div className="inline-flex items-center max-w-full px-[15px] py-[10px] rounded-[30px] bg-[#FFF8E9] border-2 border-[#382F27]">
-      <span className="text-[15px] font-extrabold text-[#382F27] truncate leading-none">
+    <div className="inline-flex items-center max-w-full px-[14px] py-[9px] rounded-[30px] bg-[#FFF8E9] border-2 border-[#382F27]">
+      <span className="text-[14px] font-extrabold text-[#382F27] truncate leading-none">
         {label}
       </span>
     </div>

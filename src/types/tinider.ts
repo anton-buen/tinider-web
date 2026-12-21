@@ -57,5 +57,5 @@ export interface GroupRoomState {
 }
 
 export type GateOption = 'Dapitan' | 'P. Noval' | 'Lacson' | 'España';
-export type BudgetOption = 'Tipid' | 'Regular' | "Deserve 'Ko To";
+export type BudgetOption = 'Tipid' | 'Regular' | "Deserve 'Ko To" | 'Any';
 export type ModeOption = 'Solo' | 'Group';

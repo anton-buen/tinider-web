@@ -1,10 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import {
+  SfxMuteToggleButton,
   TiniderBackButton,
   TiniderContextPill,
   TiniderSpinner,
 } from '../components/TiniderWidgets';
 import { useToast } from '../components/ToastProvider';
+import { playSave, playTap } from '../lib/soundEffects';
 import {
   deleteSavedSpot,
   listSavedSpots,
@@ -58,6 +60,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
   };
 
   const handleToggleVisited = async (record: SavedSpotRecord) => {
+    playTap();
     try {
       await updateSavedSpot({
         spotId: record.spotId,
@@ -70,6 +73,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
   };
 
   const openEditNote = (record: SavedSpotRecord) => {
+    playTap();
     setEditingRecord(record);
     setNoteInput(record.note);
     setNoteValidationError(null);
@@ -81,6 +85,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
     setEditingRecord(null);
     try {
       await updateSavedSpot({ spotId, note: nextNote });
+      playSave();
       showToast('Note updated.');
       await refreshManually();
     } catch (err) {
@@ -106,6 +111,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
     if (!deletingRecord) return;
     const target = deletingRecord;
     setDeletingRecord(null);
+    playTap();
     try {
       await deleteSavedSpot(target.spotId);
       showToast(`Removed ${target.name}.`);
@@ -116,10 +122,13 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
   };
 
   return (
-    <div className="flex-1 min-h-0 flex flex-col px-[24px] py-[20px]">
-      <div className="flex items-center justify-between gap-3">
+    <div className="flex-1 min-h-0 flex flex-col px-5 md:px-6 pt-[max(24px,env(safe-area-inset-top))] md:pt-7 pb-[max(24px,env(safe-area-inset-bottom))] md:pb-7">
+      <div className="flex items-center justify-between gap-2">
         <TiniderBackButton onClick={onBack} />
-        <TiniderContextPill label="Cloud synced" />
+        <div className="flex items-center gap-2">
+          <SfxMuteToggleButton compact className="md:hidden" />
+          <TiniderContextPill label="Cloud synced" />
+        </div>
       </div>
 
       <h1 className="mt-6 text-[38px] leading-none font-black text-[#382F27]">Saved spots</h1>
@@ -127,7 +136,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
         Your bookmarked WalkCards, notes, and visit history.
       </p>
 
-      <div className="mt-[18px] flex-1 overflow-y-auto">
+      <div className="mt-[18px] flex-1 min-h-0 overflow-y-auto no-scrollbar pb-4">
         {isLoading ? (
           <div className="h-full min-h-[240px] flex items-center justify-center">
             <TiniderSpinner size={40} />
@@ -174,7 +183,7 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
                   <button
                     type="button"
                     onClick={() => void handleToggleVisited(record)}
-                    className={`px-[12px] py-[7px] rounded-[20px] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] cursor-pointer ${
+                    className={`px-[12px] py-[7px] rounded-[20px] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] transition-transform active:translate-y-[1px] cursor-pointer ${
                       record.visited ? 'bg-[#A9F3D0]' : 'bg-[#FFD84D]'
                     }`}
                   >
@@ -184,15 +193,18 @@ export const SavedSpotsScreen: React.FC<SavedSpotsScreenProps> = ({ onBack }) =>
                   <button
                     type="button"
                     onClick={() => openEditNote(record)}
-                    className="px-[12px] py-[7px] rounded-[20px] bg-[#FFF8E9] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] cursor-pointer"
+                    className="px-[12px] py-[7px] rounded-[20px] bg-[#FFF8E9] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] transition-transform active:translate-y-[1px] cursor-pointer"
                   >
                     {record.note.length === 0 ? 'Add note' : 'Edit note'}
                   </button>
 
                   <button
                     type="button"
-                    onClick={() => setDeletingRecord(record)}
-                    className="px-[12px] py-[7px] rounded-[20px] bg-[#F3CACA] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] cursor-pointer"
+                    onClick={() => {
+                      playTap();
+                      setDeletingRecord(record);
+                    }}
+                    className="px-[12px] py-[7px] rounded-[20px] bg-[#F3CACA] border-2 border-[#382F27] text-[13px] font-extrabold text-[#382F27] transition-transform active:translate-y-[1px] cursor-pointer"
                   >
                     Delete
                   </button>

@@ -9,11 +9,18 @@
   body {
     margin: 0;
     padding: 0;
-    font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
-    background-color: #f3ead8;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      'Noto Sans', sans-serif;
     color: #382f27;
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: none;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
   }
 
   * {
@@ -21,9 +28,26 @@
   }
 }
 
-.safe-shell {
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+/* Hide thick browser scrollbars inside the app frame so margins stay symmetrical */
+.no-scrollbar,
+.safe-shell * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.safe-shell *::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@media (min-width: 768px) {
+  .tinider-dot-backdrop {
+    background-color: #f2e8d5;
+    background-image: radial-gradient(rgba(56, 47, 39, 0.11) 1.5px, transparent 1.5px);
+    background-size: 22px 22px;
+  }
 }
 
 /* Ensure Leaflet panes stay inside z-index bounds below modals/toasts */

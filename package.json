@@ -1,12 +1,16 @@
 {
   "name": "tinider-web",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sync:spots": "node scripts/sync-food-spots.mjs",
+    "verify:spots": "node scripts/verify-seed.mjs",
+    "expand:osm": "node scripts/fetch-osm-ust.mjs",
+    "enrich:images": "node scripts/enrich-spot-images.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",

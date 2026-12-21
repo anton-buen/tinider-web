@@ -1,10 +1,10 @@
 {
   "dataset_info": {
-    "title": "UST Campus Perimeter Food Spots Dataset (Expanded 75)",
+    "title": "UST Campus Perimeter Food Spots Dataset (260 Active)",
     "university": "University of Santo Tomas (UST), Sampaloc, Manila",
     "currency": "PHP",
-    "last_updated": "2026-11",
-    "total_entries": 75,
+    "last_updated": "2026-12",
+    "total_entries": 260,
     "gates_reference": {
       "Gate 1 & Gate 2": "España Boulevard (Main / Arch of the Centuries / The One Santo Tomas side)",
       "Gate 3": "España Boulevard (Central / UST Hospital / Main Bldg side)",
@@ -21,7 +21,11 @@
       "street_address": "P. Noval St. cor. J. Barlin St., Sampaloc, Manila",
       "nearest_gate": "Gate 7 (P. Noval)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Carinderia", "Turo-Turo"],
+      "cuisine_type": [
+        "Filipino",
+        "Carinderia",
+        "Turo-Turo"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 130,
@@ -34,7 +38,13 @@
         "Lechon Kawali"
       ],
       "operating_hours": "09:00 - 21:00 (Mon-Sat)",
-      "tags": ["budget", "legendary", "student-favorite", "dessert"]
+      "tags": [
+        "budget",
+        "legendary",
+        "student-favorite",
+        "dessert"
+      ],
+      "image_url": "/images/foodspots/ust-fs-001_mang_tootz_food_house.jpg"
     },
     {
       "id": "UST-FS-002",
@@ -42,7 +52,11 @@
       "street_address": "1217 Juaning St. (off Dapitan St.), Sampaloc, Manila",
       "nearest_gate": "Gate 11 (Dapitan)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Chinese-Filipino", "Dimsum", "Rice Meals"],
+      "cuisine_type": [
+        "Chinese-Filipino",
+        "Dimsum",
+        "Rice Meals"
+      ],
       "price_range_php": {
         "min": 65,
         "max": 120,
@@ -54,7 +68,12 @@
         "Special Chili Garlic Sauce"
       ],
       "operating_hours": "08:00 - 23:00 (Daily)",
-      "tags": ["ultra-budget", "quick-bite", "student-staple"]
+      "tags": [
+        "ultra-budget",
+        "quick-bite",
+        "student-staple"
+      ],
+      "image_url": "/images/foodspots/ust-fs-002_dimsum_treats_juaning.jpg"
     },
     {
       "id": "UST-FS-003",
@@ -62,7 +81,11 @@
       "street_address": "Asturias St. near Dapitan St., Sampaloc, Manila",
       "nearest_gate": "Gate 10 (Dapitan)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Chinese-Filipino", "Dimsum", "Noodles"],
+      "cuisine_type": [
+        "Chinese-Filipino",
+        "Dimsum",
+        "Noodles"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 130,
@@ -75,7 +98,12 @@
         "Shark's Fin Dumpling"
       ],
       "operating_hours": "09:00 - 22:00 (Daily)",
-      "tags": ["budget", "quick-bite", "dimsum"]
+      "tags": [
+        "budget",
+        "quick-bite",
+        "dimsum"
+      ],
+      "image_url": "/images/foodspots/ust-fs-003_angkong_dimsum_house.jpg"
     },
     {
       "id": "UST-FS-004",
@@ -83,7 +111,11 @@
       "street_address": "1224 Asturias St., Sampaloc, Manila",
       "nearest_gate": "Gate 10 (Dapitan)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Silog", "Fruit Shakes"],
+      "cuisine_type": [
+        "Filipino",
+        "Silog",
+        "Fruit Shakes"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 140,
@@ -95,7 +127,12 @@
         "Mango Graham Shake"
       ],
       "operating_hours": "08:00 - 21:00 (Mon-Sat)",
-      "tags": ["budget", "shakes", "casual-hangout"]
+      "tags": [
+        "budget",
+        "shakes",
+        "casual-hangout"
+      ],
+      "image_url": "/images/foodspots/ust-fs-004_lovelite.jpg"
     },
     {
       "id": "UST-FS-005",
@@ -103,15 +140,27 @@
       "street_address": "P. Noval St. near Dapitan St., Sampaloc, Manila",
       "nearest_gate": "Gate 8 (P. Noval)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Korean"],
+      "cuisine_type": [
+        "Korean"
+      ],
       "price_range_php": {
         "min": 130,
         "max": 260,
         "average_meal": 180
       },
-      "popular_items": ["Bibimbap", "Rabokki", "Kimchi Fried Rice", "Pajeon"],
+      "popular_items": [
+        "Bibimbap",
+        "Rabokki",
+        "Kimchi Fried Rice",
+        "Pajeon"
+      ],
       "operating_hours": "10:30 - 21:30 (Daily)",
-      "tags": ["large-portions", "barkada", "korean"]
+      "tags": [
+        "large-portions",
+        "barkada",
+        "korean"
+      ],
+      "image_url": "/images/foodspots/ust-fs-005_santorini_korean_restaurant.jpg"
     },
     {
       "id": "UST-FS-006",
@@ -119,7 +168,10 @@
       "street_address": "V. Concepcion St. / Dapitan Area, Sampaloc, Manila",
       "nearest_gate": "Gate 11 (Dapitan)",
       "walking_time_minutes": 4,
-      "cuisine_type": ["American", "Chicken Wings"],
+      "cuisine_type": [
+        "American",
+        "Chicken Wings"
+      ],
       "price_range_php": {
         "min": 125,
         "max": 250,
@@ -131,7 +183,12 @@
         "3-pc Wings Rice Meal"
       ],
       "operating_hours": "11:00 - 22:00 (Daily)",
-      "tags": ["wings", "barkada", "comfort-food"]
+      "tags": [
+        "wings",
+        "barkada",
+        "comfort-food"
+      ],
+      "image_url": "/images/foodspots/ust-fs-006_tiger_winx.jpg"
     },
     {
       "id": "UST-FS-007",
@@ -139,15 +196,28 @@
       "street_address": "Asturias St., Sampaloc, Manila",
       "nearest_gate": "Gate 10 (Dapitan)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Japanese", "Rice Bowls"],
+      "cuisine_type": [
+        "Japanese",
+        "Rice Bowls"
+      ],
       "price_range_php": {
         "min": 110,
         "max": 190,
         "average_meal": 145
       },
-      "popular_items": ["Oyakudon", "Katsudon", "Gyudon", "Chicken Karaage"],
+      "popular_items": [
+        "Oyakudon",
+        "Katsudon",
+        "Gyudon",
+        "Chicken Karaage"
+      ],
       "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["japanese", "rice-bowls", "air-conditioned"]
+      "tags": [
+        "japanese",
+        "rice-bowls",
+        "air-conditioned"
+      ],
+      "image_url": "/images/foodspots/ust-fs-007_chew_york.jpg"
     },
     {
       "id": "UST-FS-008",
@@ -155,7 +225,10 @@
       "street_address": "1240 Asturias St., Sampaloc, Manila",
       "nearest_gate": "Gate 10 (Dapitan)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Mexican", "Tex-Mex"],
+      "cuisine_type": [
+        "Mexican",
+        "Tex-Mex"
+      ],
       "price_range_php": {
         "min": 120,
         "max": 230,
@@ -168,7 +241,12 @@
         "Horchata"
       ],
       "operating_hours": "11:00 - 21:00 (Mon-Sat)",
-      "tags": ["mexican", "merienda", "savory"]
+      "tags": [
+        "mexican",
+        "merienda",
+        "savory"
+      ],
+      "image_url": "/images/foodspots/ust-fs-008_la_frontera_tex_mex.jpg"
     },
     {
       "id": "UST-FS-009",
@@ -176,7 +254,10 @@
       "street_address": "Dapitan St. near Antonio St., Sampaloc, Manila",
       "nearest_gate": "Gate 11 (Dapitan)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Chinese-Filipino", "Rice Toppings"],
+      "cuisine_type": [
+        "Chinese-Filipino",
+        "Rice Toppings"
+      ],
       "price_range_php": {
         "min": 85,
         "max": 150,
@@ -188,7 +269,12 @@
         "Dimsum Platter"
       ],
       "operating_hours": "09:30 - 21:30 (Daily)",
-      "tags": ["generous-serving", "budget", "rice-toppings"]
+      "tags": [
+        "generous-serving",
+        "budget",
+        "rice-toppings"
+      ],
+      "image_url": "/images/foodspots/ust-fs-009_dimsum_kitchen_dapitan.jpg"
     },
     {
       "id": "UST-FS-010",
@@ -212,7 +298,12 @@
         "Baked Lasagna"
       ],
       "operating_hours": "10:00 - 21:00 (Daily)",
-      "tags": ["pasta", "group-sharing", "casual"]
+      "tags": [
+        "pasta",
+        "group-sharing",
+        "casual"
+      ],
+      "image_url": "/images/foodspots/ust-fs-010_las_tres_marias.jpg"
     },
     {
       "id": "UST-FS-011",
@@ -220,7 +311,10 @@
       "street_address": "España Blvd. beside The One Santo Tomas, Sampaloc, Manila",
       "nearest_gate": "Gate 2 (España)",
       "walking_time_minutes": 1,
-      "cuisine_type": ["Filipino", "Carinderia"],
+      "cuisine_type": [
+        "Filipino",
+        "Carinderia"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 120,
@@ -234,10 +328,11 @@
       ],
       "operating_hours": "07:00 - 20:00 (Mon-Sat)",
       "tags": [
-        "ultra-budget", 
-        "closest-to-gate", 
+        "ultra-budget",
+        "closest-to-gate",
         "home-cooked"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-011_green_place_carinderia.jpg"
     },
     {
       "id": "UST-FS-013",
@@ -245,15 +340,27 @@
       "street_address": "A.H. Lacson Ave. cor. P. Florentino St., Sampaloc, Manila",
       "nearest_gate": "Gate 6 (Lacson) / Gate 14 (Dapitan-Lacson)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino", "Silog"],
+      "cuisine_type": [
+        "Filipino",
+        "Silog"
+      ],
       "price_range_php": {
         "min": 80,
         "max": 145,
         "average_meal": 105
       },
-      "popular_items": ["Tapsilog", "Lechon Kawali Silog", "Pork Sisig"],
+      "popular_items": [
+        "Tapsilog",
+        "Lechon Kawali Silog",
+        "Pork Sisig"
+      ],
       "operating_hours": "06:00 - 23:00 (Daily)",
-      "tags": ["budget", "silog", "lacson-side"]
+      "tags": [
+        "budget",
+        "silog",
+        "lacson-side"
+      ],
+      "image_url": "/images/foodspots/ust-fs-013_ilar_s_tapsilogan.jpg"
     },
     {
       "id": "UST-FS-014",
@@ -261,7 +368,9 @@
       "street_address": "Dapitan St. near Antonio St., Sampaloc, Manila",
       "nearest_gate": "Gate 11 (Dapitan)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Korean-Style Fried Chicken"],
+      "cuisine_type": [
+        "Korean-Style Fried Chicken"
+      ],
       "price_range_php": {
         "min": 115,
         "max": 240,
@@ -273,7 +382,12 @@
         "Snow Cheese"
       ],
       "operating_hours": "10:00 - 23:00 (Daily)",
-      "tags": ["boneless-chicken", "takeout-friendly", "popular"]
+      "tags": [
+        "boneless-chicken",
+        "takeout-friendly",
+        "popular"
+      ],
+      "image_url": "/images/foodspots/ust-fs-014_24_chicken_dapitan.jpg"
     },
     {
       "id": "UST-FS-015",
@@ -281,15 +395,29 @@
       "street_address": "Asturias St. / Dapitan Area, Sampaloc, Manila",
       "nearest_gate": "Gate 10 (Dapitan)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Cafe", "Korean Pastries", "Coffee"],
+      "cuisine_type": [
+        "Cafe",
+        "Korean Pastries",
+        "Coffee"
+      ],
       "price_range_php": {
         "min": 120,
         "max": 240,
         "average_meal": 170
       },
-      "popular_items": ["Spanish Latte", "Croffles", "Matcha Einspanner"],
+      "popular_items": [
+        "Spanish Latte",
+        "Croffles",
+        "Matcha Einspanner"
+      ],
       "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["aesthetic", "study-cafe", "wifi", "air-conditioned"]
+      "tags": [
+        "aesthetic",
+        "study-cafe",
+        "wifi",
+        "air-conditioned"
+      ],
+      "image_url": "/images/foodspots/ust-fs-015_yeoubi_cafe.jpg"
     },
     {
       "id": "UST-FS-016",
@@ -297,7 +425,11 @@
       "street_address": "P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 7 (P. Noval)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["German-Filipino", "Sausages", "Rice Meals"],
+      "cuisine_type": [
+        "German-Filipino",
+        "Sausages",
+        "Rice Meals"
+      ],
       "price_range_php": {
         "min": 85,
         "max": 165,
@@ -309,7 +441,12 @@
         "Cheesy Franks"
       ],
       "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["sausages", "customizable-sides", "student-friendly"]
+      "tags": [
+        "sausages",
+        "customizable-sides",
+        "student-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-016_cow_wow_sausage_haus.jpg"
     },
     {
       "id": "UST-FS-017",
@@ -317,7 +454,10 @@
       "street_address": "P. Campa St. near España Blvd., Sampaloc, Manila",
       "nearest_gate": "Gate 1 (España)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino", "Traditional Carinderia"],
+      "cuisine_type": [
+        "Filipino",
+        "Traditional Carinderia"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 130,
@@ -330,7 +470,12 @@
         "Dinuguan"
       ],
       "operating_hours": "07:00 - 20:00 (Mon-Sat)",
-      "tags": ["historic", "home-cooked", "budget"]
+      "tags": [
+        "historic",
+        "home-cooked",
+        "budget"
+      ],
+      "image_url": "/images/foodspots/ust-fs-017_lopez_canteen.jpg"
     },
     {
       "id": "UST-FS-018",
@@ -338,15 +483,27 @@
       "street_address": "P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 7 (P. Noval)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Japanese-Filipino", "Cooked-to-Order"],
+      "cuisine_type": [
+        "Japanese-Filipino",
+        "Cooked-to-Order"
+      ],
       "price_range_php": {
         "min": 90,
         "max": 160,
         "average_meal": 120
       },
-      "popular_items": ["Tonkatsu Rice Bowl", "Chicken Teriyaki", "Pork Sisig"],
+      "popular_items": [
+        "Tonkatsu Rice Bowl",
+        "Chicken Teriyaki",
+        "Pork Sisig"
+      ],
       "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["cooked-to-order", "budget", "warm-meals"]
+      "tags": [
+        "cooked-to-order",
+        "budget",
+        "warm-meals"
+      ],
+      "image_url": "/images/foodspots/ust-fs-018_j_g_foodhouse.jpg"
     },
     {
       "id": "UST-FS-019",
@@ -354,7 +511,11 @@
       "street_address": "1125 Dos Castillas St., Sampaloc, Manila",
       "nearest_gate": "Gate 5 (Lacson)",
       "walking_time_minutes": 4,
-      "cuisine_type": ["Cafe", "Comfort Food", "Pasta"],
+      "cuisine_type": [
+        "Cafe",
+        "Comfort Food",
+        "Pasta"
+      ],
       "price_range_php": {
         "min": 130,
         "max": 250,
@@ -367,7 +528,13 @@
         "Clubhouse Sandwich"
       ],
       "operating_hours": "12:00 - 23:00 (Tue-Sun)",
-      "tags": ["hangout", "open-mic", "board-games", "study-friendly"]
+      "tags": [
+        "hangout",
+        "open-mic",
+        "board-games",
+        "study-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-019_ichill_theater_cafe.jpg"
     },
     {
       "id": "UST-FS-020",
@@ -375,7 +542,11 @@
       "street_address": "España Blvd. cor. P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
       "walking_time_minutes": 1,
-      "cuisine_type": ["Food Court", "Snacks", "Fast Casual"],
+      "cuisine_type": [
+        "Food Court",
+        "Snacks",
+        "Fast Casual"
+      ],
       "price_range_php": {
         "min": 65,
         "max": 180,
@@ -388,7 +559,13 @@
         "Rice Bowls"
       ],
       "operating_hours": "08:00 - 21:00 (Daily)",
-      "tags": ["air-conditioned", "variety", "closest-to-gate", "merienda"]
+      "tags": [
+        "air-conditioned",
+        "variety",
+        "closest-to-gate",
+        "merienda"
+      ],
+      "image_url": "/images/foodspots/ust-fs-020_the_one_santo_tomas_food_court.jpg"
     },
     {
       "id": "UST-FS-021",
@@ -396,7 +573,10 @@
       "street_address": "España Blvd. near P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 2 (España)",
       "walking_time_minutes": 2,
-      "cuisine_type": ["Korean Convenience Store", "Ramyeon"],
+      "cuisine_type": [
+        "Korean Convenience Store",
+        "Ramyeon"
+      ],
       "price_range_php": {
         "min": 75,
         "max": 160,
@@ -408,7 +588,13 @@
         "Kimbap"
       ],
       "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "korean-mart", "late-night", "quick-bite"]
+      "tags": [
+        "24-hours",
+        "korean-mart",
+        "late-night",
+        "quick-bite"
+      ],
+      "image_url": "/images/foodspots/ust-fs-021_funhan_mart_espana.jpg"
     },
     {
       "id": "UST-FS-022",
@@ -416,7 +602,11 @@
       "street_address": "I. Delos Reyes St. cor. P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 7 (P. Noval)",
       "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino Street Food", "Grilled", "Snacks"],
+      "cuisine_type": [
+        "Filipino Street Food",
+        "Grilled",
+        "Snacks"
+      ],
       "price_range_php": {
         "min": 25,
         "max": 95,
@@ -429,7 +619,13 @@
         "Pares Mami"
       ],
       "operating_hours": "17:00 - 23:00 (Mon-Sat)",
-      "tags": ["street-food", "ultra-budget", "merienda", "evening-only"]
+      "tags": [
+        "street-food",
+        "ultra-budget",
+        "merienda",
+        "evening-only"
+      ],
+      "image_url": "/images/foodspots/ust-fs-022_i_delos_reyes_night_street_food_market.jpg"
     },
     {
       "id": "UST-FS-023",
@@ -437,7 +633,10 @@
       "street_address": "Dapitan Area, Sampaloc, Manila",
       "nearest_gate": "Gate 11 (Dapitan)",
       "walking_time_minutes": 4,
-      "cuisine_type": ["Specialty Coffee", "Pastries"],
+      "cuisine_type": [
+        "Specialty Coffee",
+        "Pastries"
+      ],
       "price_range_php": {
         "min": 110,
         "max": 200,
@@ -449,7 +648,12 @@
         "Butter Croissant"
       ],
       "operating_hours": "10:00 - 02:00 (Daily)",
-      "tags": ["late-night", "study-cafe", "coffee"]
+      "tags": [
+        "late-night",
+        "study-cafe",
+        "coffee"
+      ],
+      "image_url": "/images/foodspots/ust-fs-023_midnight_coffee.jpg"
     },
     {
       "id": "UST-FS-024",
@@ -466,9 +670,18 @@
         "max": 220,
         "average_meal": 150
       },
-      "popular_items": ["Pork BBQ Skewers", "Grilled Liempo", "Sizzling Sisig"],
+      "popular_items": [
+        "Pork BBQ Skewers",
+        "Grilled Liempo",
+        "Sizzling Sisig"
+      ],
       "operating_hours": "16:00 - 01:00 (Daily)",
-      "tags": ["dinner", "barkada", "grilled"]
+      "tags": [
+        "dinner",
+        "barkada",
+        "grilled"
+      ],
+      "image_url": "/images/foodspots/ust-fs-024_james_che_bbq_house.jpg"
     },
     {
       "id": "UST-FS-025",
@@ -476,7 +689,10 @@
       "street_address": "España Blvd. cor. P. Noval St., Sampaloc, Manila",
       "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
       "walking_time_minutes": 1,
-      "cuisine_type": ["Fast Food", "Filipino"],
+      "cuisine_type": [
+        "Fast Food",
+        "Filipino"
+      ],
       "price_range_php": {
         "min": 89,
         "max": 195,
@@ -488,1000 +704,13 @@
         "Yumburger"
       ],
       "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "fast-food", "air-conditioned", "closest-to-gate"]
-    },
-    {
-      "id": "UST-FS-026",
-      "name": "Nomu Cafe (UST Dapitan)",
-      "street_address": "200 A.H. Lacson Ave. cor. Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Cafe", "Multi-Cuisine", "Milk Tea"],
-      "price_range_php": {
-        "min": 120,
-        "max": 240,
-        "average_meal": 175
-      },
-      "popular_items": [
-        "Cheese Foam Milk Tea",
-        "Korean Cream Cheese Bun",
-        "Rice Meals"
-      ],
-      "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["air-conditioned", "milk-tea", "study-cafe", "hangout"]
-    },
-    {
-      "id": "UST-FS-027",
-      "name": "Manila Cafe",
-      "street_address": "Annie's Place Bldg., 1015 P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 7 (P. Noval)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Cafe", "Pizza", "Coffee"],
-      "price_range_php": {
-        "min": 110,
-        "max": 230,
-        "average_meal": 160
-      },
-      "popular_items": [
-        "Iced Spanish Latte",
-        "Brick-Oven Pizza",
-        "Creamy Pasta"
-      ],
-      "operating_hours": "09:00 - 00:00 (Daily)",
-      "tags": ["wifi", "study-cafe", "air-conditioned", "late-night"]
-    },
-    {
-      "id": "UST-FS-028",
-      "name": "Mang Larry's Isawan (FuseBox)",
-      "street_address": "2/F FuseBox Lifestyle Complex, Asturias St., Sampaloc, Manila",
-      "nearest_gate": "Gate 10 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino Street Food", "Grilled BBQ"],
-      "price_range_php": {
-        "min": 45,
-        "max": 120,
-        "average_meal": 80
-      },
-      "popular_items": [
-        "Grilled Isaw",
-        "Pork BBQ Skewers",
-        "Bulaklak",
-        "Special Vinegar Sauce"
-      ],
-      "operating_hours": "14:00 - 22:00 (Mon-Sat)",
-      "tags": ["street-food", "merienda", "budget", "grilled"]
-    },
-    {
-      "id": "UST-FS-029",
-      "name": "Somedae Cafe",
-      "street_address": "Unit 1-0 FuseBox, Asturias St., Sampaloc, Manila",
-      "nearest_gate": "Gate 10 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Cafe", "Desserts", "Korean Drinks"],
-      "price_range_php": {
-        "min": 120,
-        "max": 230,
-        "average_meal": 165
-      },
-      "popular_items": [
-        "Sweet Signature Lattes",
-        "Croffles",
-        "Korean-Style Mini Cakes"
-      ],
-      "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["aesthetic", "dessert", "air-conditioned", "hangout"]
-    },
-    {
-      "id": "UST-FS-030",
-      "name": "Al Jograts",
-      "street_address": "Dapitan Area, Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Persian-Filipino", "Kebab", "Shawarma"],
-      "price_range_php": {
-        "min": 95,
-        "max": 185,
-        "average_meal": 130
-      },
-      "popular_items": [
-        "Double Kebab Rice Meal",
-        "Beef Shawarma Rice",
-        "Special Garlic Sauce"
-      ],
-      "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["student-favorite", "budget", "savory", "rice-meals"]
-    },
-    {
-      "id": "UST-FS-031",
-      "name": "Chowpoint",
-      "street_address": "Dapitan St. cor. Rosarito St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 4,
-      "cuisine_type": ["Chinese-Filipino", "Rice Meals"],
-      "price_range_php": {
-        "min": 85,
-        "max": 135,
-        "average_meal": 95
-      },
-      "popular_items": [
-        "89-Peso Rice Combo",
-        "Crunchy Chicken Chop Rice",
-        "Steamed Dumplings"
-      ],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["ultra-budget", "generous-serving", "student-staple"]
-    },
-    {
-      "id": "UST-FS-032",
-      "name": "Hadouken",
-      "street_address": "Dapitan Area, Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Japanese", "Sushi", "Maki"],
-      "price_range_php": {
-        "min": 75,
-        "max": 140,
-        "average_meal": 99
-      },
-      "popular_items": [
-        "California Maki",
-        "Baked Sushi Tray",
-        "Japanese Rice Bowls"
-      ],
-      "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["budget", "japanese", "sushi", "takeout-friendly"]
-    },
-    {
-      "id": "UST-FS-033",
-      "name": "Pelis' Chicken",
-      "street_address": "Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Fried Chicken", "Chicken Wings"],
-      "price_range_php": {
-        "min": 115,
-        "max": 210,
-        "average_meal": 145
-      },
-      "popular_items": [
-        "Lemon Pepper Chicken",
-        "Flavored Wings Rice Meal",
-        "Garlic Butter Chicken"
-      ],
-      "operating_hours": "10:30 - 21:30 (Daily)",
-      "tags": ["wings", "comfort-food", "student-favorite"]
-    },
-    {
-      "id": "UST-FS-034",
-      "name": "Chiquitos",
-      "street_address": "Asturias St., Sampaloc, Manila",
-      "nearest_gate": "Gate 10 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Chicken Rice Meals"],
-      "price_range_php": {
-        "min": 85,
-        "max": 145,
-        "average_meal": 110
-      },
-      "popular_items": [
-        "Chick Magnet Meal",
-        "Hot Chick Spicy Chicken",
-        "Crispy Fillet with Gravy"
-      ],
-      "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["budget", "quick-bite", "student-staple"]
-    },
-    {
-      "id": "UST-FS-035",
-      "name": "Enrico's Carinderia",
-      "street_address": "G. Tolentino St. (off P. Noval St.), Sampaloc, Manila",
-      "nearest_gate": "Gate 7 (P. Noval)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino", "Lutong Bahay", "Carinderia"],
-      "price_range_php": {
-        "min": 70,
-        "max": 120,
-        "average_meal": 90
-      },
-      "popular_items": [
-        "Lutong Bahay Ulam Combos",
-        "Pork Adobo",
-        "Sinigang na Baboy"
-      ],
-      "operating_hours": "07:00 - 20:00 (Mon-Sat)",
-      "tags": ["ultra-budget", "home-cooked", "lunch-spot"]
-    },
-    {
-      "id": "UST-FS-036",
-      "name": "Garaje Grill",
-      "street_address": "Dapitan Area, Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 4,
-      "cuisine_type": ["Filipino", "Sizzling", "Grilled"],
-      "price_range_php": {
-        "min": 95,
-        "max": 180,
-        "average_meal": 130
-      },
-      "popular_items": ["Sizzling Pork Sisig", "Grilled Liempo", "Tapsilog"],
-      "operating_hours": "11:00 - 22:00 (Daily)",
-      "tags": ["sizzling", "grilled", "barkada"]
-    },
-    {
-      "id": "UST-FS-037",
-      "name": "Pho Cafe",
-      "street_address": "Dapitan Area, Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 4,
-      "cuisine_type": ["Vietnamese", "Noodles"],
-      "price_range_php": {
-        "min": 110,
-        "max": 195,
-        "average_meal": 145
-      },
-      "popular_items": [
-        "Beef Pho Noodle Soup",
-        "Fresh Spring Rolls",
-        "Vietnamese Iced Coffee"
-      ],
-      "operating_hours": "10:00 - 21:00 (Daily)",
-      "tags": ["noodles", "warm-meals", "rainy-day-favorite"]
-    },
-    {
-      "id": "UST-FS-038",
-      "name": "Unli Grill Queen",
-      "street_address": "Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino", "Sizzling", "Unlimited Rice"],
-      "price_range_php": {
-        "min": 95,
-        "max": 150,
-        "average_meal": 105
-      },
-      "popular_items": [
-        "Sizzling Kare-Kare (Unli Rice & Soup)",
-        "Sizzling Pork Sisig",
-        "Grilled Liempo"
-      ],
-      "operating_hours": "10:00 - 21:00 (Mon-Sat)",
-      "tags": ["unli-rice", "budget", "generous-serving"]
-    },
-    {
-      "id": "UST-FS-039",
-      "name": "Pinoy Bento Cafe",
-      "street_address": "España Blvd., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino-Japanese", "Bento Meals", "Cafe"],
-      "price_range_php": {
-        "min": 100,
-        "max": 185,
-        "average_meal": 135
-      },
-      "popular_items": ["Filipino Bento Boxes", "Iced Coffee", "Silog Meals"],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["chill-vibe", "air-conditioned", "bento"]
-    },
-    {
-      "id": "UST-FS-040",
-      "name": "Komplex Cafe",
-      "street_address": "1045 P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 7 (P. Noval)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Cafe", "Coffee", "Pastries"],
-      "price_range_php": {
-        "min": 110,
-        "max": 210,
-        "average_meal": 155
-      },
-      "popular_items": [
-        "Iced Spanish Latte",
-        "Croissants",
-        "All-Day Rice Meals"
-      ],
-      "operating_hours": "09:00 - 00:00 (Daily)",
-      "tags": ["study-cafe", "late-night", "air-conditioned"]
-    },
-    {
-      "id": "UST-FS-041",
-      "name": "Cotti Coffee (U-Belt)",
-      "street_address": "1229 Navarra St. cor. Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Coffee", "Grab-and-Go"],
-      "price_range_php": {
-        "min": 75,
-        "max": 150,
-        "average_meal": 105
-      },
-      "popular_items": ["Pampas Coconut Latte", "Iced Americano", "Oat Latte"],
-      "operating_hours": "07:00 - 00:00 (Daily)",
-      "tags": ["coffee", "quick-bite", "budget-coffee"]
-    },
-    {
-      "id": "UST-FS-042",
-      "name": "Masdan Coffee",
-      "street_address": "1237 Antonio St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Specialty Coffee", "Cafe"],
-      "price_range_php": {
-        "min": 100,
-        "max": 180,
-        "average_meal": 135
-      },
-      "popular_items": ["Spanish Latte", "Matcha Latte", "Signature Cold Brew"],
-      "operating_hours": "09:00 - 22:00 (Daily)",
-      "tags": ["coffee", "study-cafe", "cozy"]
-    },
-    {
-      "id": "UST-FS-043",
-      "name": "Calle Cafe (Dapitan)",
-      "street_address": "Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Cafe", "Late-Night Study Spot"],
-      "price_range_php": {
-        "min": 110,
-        "max": 200,
-        "average_meal": 150
-      },
-      "popular_items": [
-        "Iced Caramel Macchiato",
-        "Creamy Pasta",
-        "Belgian Waffles"
-      ],
-      "operating_hours": "09:00 - 02:00 (Daily)",
-      "tags": ["late-night", "study-cafe", "wifi", "air-conditioned"]
-    },
-    {
-      "id": "UST-FS-044",
-      "name": "Mad Brews",
-      "street_address": "Dapitan St. cor. A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Cafe", "Late-Night Study Spot"],
-      "price_range_php": {
-        "min": 110,
-        "max": 210,
-        "average_meal": 155
-      },
-      "popular_items": ["Signature Cold Brew", "Rice Bowls", "Pastries"],
-      "operating_hours": "09:00 - 05:00 (Daily)",
-      "tags": ["late-night", "all-nighter", "study-cafe", "wifi"]
-    },
-    {
-      "id": "UST-FS-045",
-      "name": "Black Scoop Cafe (Lacson)",
-      "street_address": "A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 5 (Lacson) / Gate 6 (Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Milk Tea", "Coffee", "All-Day Meals"],
-      "price_range_php": {
-        "min": 110,
-        "max": 220,
-        "average_meal": 160
-      },
-      "popular_items": [
-        "Brown Sugar Milk Tea",
-        "Soft-Serve Ice Cream",
-        "Chicken Wings & Pasta"
-      ],
-      "operating_hours": "09:00 - 03:00 (Daily)",
-      "tags": ["late-night", "milk-tea", "study-cafe", "air-conditioned"]
-    },
-    {
-      "id": "UST-FS-046",
-      "name": "Chingu Dachi Cafe+",
-      "street_address": "2/F 1655 Piy Margal St. cor. Don Quijote St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 5,
-      "cuisine_type": ["Korean Cafe", "Pasta", "K-Pop Hub"],
-      "price_range_php": {
-        "min": 130,
-        "max": 240,
-        "average_meal": 180
-      },
-      "popular_items": ["Doenjang Pasta", "Korean Snacks", "Iced Lattes"],
-      "operating_hours": "10:00 - 21:00 (Daily)",
-      "tags": ["k-pop", "aesthetic", "hangout", "air-conditioned"]
-    },
-    {
-      "id": "UST-FS-047",
-      "name": "Botsicake (P. Noval)",
-      "street_address": "P. Noval St. / Dapitan St. Stalls, Sampaloc, Manila",
-      "nearest_gate": "Gate 7 (P. Noval) / Gate 10 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Japanese Street Snack", "Dessert"],
-      "price_range_php": {
-        "min": 20,
-        "max": 60,
-        "average_meal": 35
-      },
-      "popular_items": [
-        "Oreo Japanese Cake",
-        "Cheese Botsicake",
-        "Mallow Cake"
-      ],
-      "operating_hours": "09:00 - 20:00 (Mon-Sat)",
-      "tags": ["ultra-budget", "merienda", "quick-bite", "dessert"]
-    },
-    {
-      "id": "UST-FS-048",
-      "name": "Daegu Korean Mart",
-      "street_address": "España Blvd., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Korean Convenience Store", "Snacks"],
-      "price_range_php": {
-        "min": 75,
-        "max": 160,
-        "average_meal": 115
-      },
-      "popular_items": [
-        "Self-Cook Ramyeon",
-        "Melona & Korean Ice Cream",
-        "Tteokbokki"
-      ],
-      "operating_hours": "08:00 - 23:00 (Daily)",
-      "tags": ["korean-mart", "quick-bite", "snacks"]
-    },
-    {
-      "id": "UST-FS-049",
-      "name": "Jollibee (Dapitan)",
-      "street_address": "Dapitan St. cor. A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Fast Food", "Filipino"],
-      "price_range_php": {
-        "min": 89,
-        "max": 195,
-        "average_meal": 135
-      },
-      "popular_items": [
-        "Chickenjoy with Rice",
-        "Jolly Spaghetti",
-        "Peach Mango Pie"
-      ],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "fast-food", "air-conditioned", "closest-to-gate"]
-    },
-    {
-      "id": "UST-FS-050",
-      "name": "Acustica Bistro & Lounge",
-      "street_address": "2/F Didache Bldg., 1508 España Blvd., Sampaloc, Manila",
-      "nearest_gate": "Gate 3 (España)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Filipino", "Bistro", "Live Music"],
-      "price_range_php": {
-        "min": 150,
-        "max": 320,
-        "average_meal": 220
-      },
-      "popular_items": [
-        "Sizzling Sisig",
-        "Crispy Pata Sharing",
-        "Carbonara",
-        "Mocktails"
-      ],
-      "operating_hours": "16:00 - 02:00 (Daily)",
-      "tags": ["dinner", "barkada", "live-music", "late-night"]
-    },
-    {
-      "id": "UST-FS-051",
-      "name": "McDonald's (España - P. Noval)",
-      "street_address": "España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Fast Food", "American"],
-      "price_range_php": {
-        "min": 79,
-        "max": 195,
-        "average_meal": 130
-      },
-      "popular_items": [
-        "Chicken McDo with Rice",
-        "McSpicy",
-        "BFF Fries",
-        "Iced Coffee"
-      ],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "fast-food", "air-conditioned", "closest-to-gate"]
-    },
-    {
-      "id": "UST-FS-052",
-      "name": "McDonald's (Dapitan - Lacson)",
-      "street_address": "Dapitan St. cor. A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Fast Food", "American"],
-      "price_range_php": {
-        "min": 79,
-        "max": 195,
-        "average_meal": 130
-      },
-      "popular_items": ["1-pc Chicken McDo", "Cheeseburger Meal", "McFlurry"],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "fast-food", "air-conditioned", "study-spot"]
-    },
-    {
-      "id": "UST-FS-053",
-      "name": "KFC (España - P. Noval)",
-      "street_address": "España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Fast Food", "Fried Chicken"],
-      "price_range_php": {
-        "min": 89,
-        "max": 210,
-        "average_meal": 140
-      },
-      "popular_items": [
-        "Original Recipe Chicken",
-        "Famous Bowl",
-        "Zinger Steak",
-        "Unli Gravy"
-      ],
-      "operating_hours": "07:00 - 23:00 (Daily)",
-      "tags": ["fast-food", "air-conditioned", "closest-to-gate", "quick-bite"]
-    },
-    {
-      "id": "UST-FS-054",
-      "name": "Chowking (España - P. Noval)",
-      "street_address": "España Blvd. near P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Chinese-Filipino", "Fast Food"],
-      "price_range_php": {
-        "min": 85,
-        "max": 190,
-        "average_meal": 130
-      },
-      "popular_items": [
-        "Pork Chao Fan with Siomai",
-        "Chinese-Style Fried Chicken Lauriat",
-        "Halo-Halo"
-      ],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "fast-food", "air-conditioned", "late-night"]
-    },
-    {
-      "id": "UST-FS-055",
-      "name": "Mang Inasal (España)",
-      "street_address": "España Blvd. near P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Grilled Chicken", "Unlimited Rice"],
-      "price_range_php": {
-        "min": 115,
-        "max": 210,
-        "average_meal": 155
-      },
-      "popular_items": [
-        "Pecho Unli-Rice",
-        "Paa Large PM1",
-        "Pork BBQ",
-        "Crema de Leche Halo-Halo"
-      ],
-      "operating_hours": "09:00 - 22:00 (Daily)",
-      "tags": ["unli-rice", "grilled", "air-conditioned", "generous-serving"]
-    },
-    {
-      "id": "UST-FS-056",
-      "name": "Tokyo Tokyo (The One Santo Tomas)",
-      "street_address": "G/F The One Santo Tomas, España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Japanese", "Fast Casual"],
-      "price_range_php": {
-        "min": 120,
-        "max": 240,
-        "average_meal": 175
-      },
-      "popular_items": [
-        "Beef Misono",
-        "Pork Tonkatsu",
-        "Prawn Tempura",
-        "Red Iced Tea"
-      ],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["japanese", "air-conditioned", "closest-to-gate", "bento"]
-    },
-    {
-      "id": "UST-FS-057",
-      "name": "BonChon Chicken (The One Santo Tomas)",
-      "street_address": "G/F The One Santo Tomas, España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Korean-Style Fried Chicken", "Fast Casual"],
-      "price_range_php": {
-        "min": 115,
-        "max": 230,
-        "average_meal": 165
-      },
-      "popular_items": [
-        "Soy Garlic Glazed Chicken",
-        "Bibimbowl",
-        "Chapchae",
-        "K-Style Fries"
-      ],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["korean", "air-conditioned", "closest-to-gate", "quick-bite"]
-    },
-    {
-      "id": "UST-FS-058",
-      "name": "Starbucks (Dapitan - Lacson)",
-      "street_address": "Dapitan St. cor. A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Coffee", "Cafe", "Pastries"],
-      "price_range_php": {
-        "min": 150,
-        "max": 320,
-        "average_meal": 225
-      },
-      "popular_items": [
-        "Barista Drink",
-        "Caramel Macchiato",
-        "Four Cheese Flatbread",
-        "Java Chip Frappuccino"
-      ],
-      "operating_hours": "06:30 - 00:00 (Daily)",
-      "tags": ["study-cafe", "air-conditioned", "coffee", "late-night"]
-    },
-    {
-      "id": "UST-FS-059",
-      "name": "Starbucks (España - P. Noval)",
-      "street_address": "España Blvd. near P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Coffee", "Cafe", "Pastries"],
-      "price_range_php": {
-        "min": 150,
-        "max": 320,
-        "average_meal": 225
-      },
-      "popular_items": [
-        "Iced White Chocolate Mocha",
-        "Sausage Roll",
-        "Cold Brew"
-      ],
-      "operating_hours": "06:30 - 00:00 (Daily)",
-      "tags": ["study-cafe", "air-conditioned", "coffee", "late-night"]
-    },
-    {
-      "id": "UST-FS-060",
-      "name": "Bo's Coffee (Dapitan)",
-      "street_address": "Dapitan St. near Navarra St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Philippine Specialty Coffee", "Cafe"],
-      "price_range_php": {
-        "min": 130,
-        "max": 260,
-        "average_meal": 185
-      },
-      "popular_items": [
-        "Iced Creamy Latte",
-        "Froccino Mocha",
-        "Chicken Pesto Pasta"
-      ],
-      "operating_hours": "07:00 - 23:00 (Daily)",
-      "tags": ["study-cafe", "wifi", "air-conditioned", "coffee"]
-    },
-    {
-      "id": "UST-FS-061",
-      "name": "Seattle's Best Coffee (Lacson)",
-      "street_address": "A.H. Lacson Ave. near UST Hospital, Sampaloc, Manila",
-      "nearest_gate": "Gate 5 (Lacson) / Gate 6 (Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Coffee", "Cafe", "Sandwiches"],
-      "price_range_php": {
-        "min": 140,
-        "max": 280,
-        "average_meal": 200
-      },
-      "popular_items": [
-        "Javakula",
-        "Iced Mocha",
-        "Breakfast Croissant Sandwich"
-      ],
-      "operating_hours": "07:00 - 23:00 (Daily)",
-      "tags": ["study-cafe", "air-conditioned", "coffee", "lacson-side"]
-    },
-    {
-      "id": "UST-FS-062",
-      "name": "Army Navy Burger + Burrito (Lacson)",
-      "street_address": "A.H. Lacson Ave. cor. Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 6 (Lacson) / Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["American-Mexican", "Burgers", "Burritos"],
-      "price_range_php": {
-        "min": 155,
-        "max": 320,
-        "average_meal": 225
-      },
-      "popular_items": [
-        "Classic Burger",
-        "Steak Burrito",
-        "Freedom Fries",
-        "Libertea"
-      ],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "air-conditioned", "late-night", "savory"]
-    },
-    {
-      "id": "UST-FS-063",
-      "name": "Yellow Cab Pizza Co. (Lacson)",
-      "street_address": "A.H. Lacson Ave. near Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 6 (Lacson) / Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Pizza", "Pasta", "Chicken Wings"],
-      "price_range_php": {
-        "min": 160,
-        "max": 350,
-        "average_meal": 240
-      },
-      "popular_items": [
-        "New York's Finest Pizza",
-        "Charlie Chan Chicken Pasta",
-        "Hot Wings"
-      ],
-      "operating_hours": "10:00 - 23:00 (Daily)",
-      "tags": ["barkada", "group-sharing", "air-conditioned", "pizza"]
-    },
-    {
-      "id": "UST-FS-064",
-      "name": "Shakey's Pizza Parlor (España)",
-      "street_address": "España Blvd. near M. Dela Fuente St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Pizza", "Fried Chicken", "Family Dining"],
-      "price_range_php": {
-        "min": 165,
-        "max": 360,
-        "average_meal": 245
-      },
-      "popular_items": [
-        "Manager's Choice Thin Crust",
-        "Chicken 'n' Mojos",
-        "Carbonara Platter"
-      ],
-      "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["barkada", "group-sharing", "air-conditioned", "celebration"]
-    },
-    {
-      "id": "UST-FS-065",
-      "name": "Tapa King (España)",
-      "street_address": "España Blvd. near P. Campa St., Sampaloc, Manila",
-      "nearest_gate": "Gate 1 (España)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Silog", "All-Day Breakfast"],
-      "price_range_php": {
-        "min": 120,
-        "max": 210,
-        "average_meal": 160
-      },
-      "popular_items": [
-        "Tapa King Classic",
-        "Tapa Flakes",
-        "Danggit & Egg",
-        "Sinigang na Baboy"
-      ],
-      "operating_hours": "06:00 - 23:00 (Daily)",
-      "tags": ["breakfast", "silog", "air-conditioned", "comfort-food"]
-    },
-    {
-      "id": "UST-FS-066",
-      "name": "Pancake House (Lacson)",
-      "street_address": "A.H. Lacson Ave. near UST Hospital, Sampaloc, Manila",
-      "nearest_gate": "Gate 5 (Lacson) / Gate 6 (Lacson)",
-      "walking_time_minutes": 3,
-      "cuisine_type": ["Comfort Food", "All-Day Breakfast", "Pancakes"],
-      "price_range_php": {
-        "min": 160,
-        "max": 340,
-        "average_meal": 235
-      },
-      "popular_items": [
-        "Classic Pancakes",
-        "Best Taco in Town",
-        "Pan Chicken",
-        "Spaghetti with Meat Sauce"
-      ],
-      "operating_hours": "07:00 - 22:00 (Daily)",
-      "tags": ["breakfast", "comfort-food", "air-conditioned", "lacson-side"]
-    },
-    {
-      "id": "UST-FS-067",
-      "name": "Pares Retiro (Dapitan)",
-      "street_address": "Dapitan St. near A.H. Lacson Ave., Sampaloc, Manila",
-      "nearest_gate": "Gate 14 (Dapitan-Lacson)",
-      "walking_time_minutes": 4,
-      "cuisine_type": ["Filipino", "Beef Pares", "Comfort Food"],
-      "price_range_php": {
-        "min": 115,
-        "max": 220,
-        "average_meal": 155
-      },
-      "popular_items": [
-        "Signature Beef Pares",
-        "Sizzling Sisig",
-        "Lechon Kawali",
-        "Bone Marrow Pares"
-      ],
-      "operating_hours": "09:00 - 00:00 (Daily)",
-      "tags": ["savory", "warm-meals", "late-night", "barkada"]
-    },
-    {
-      "id": "UST-FS-068",
-      "name": "24 Chicken (P. Noval)",
-      "street_address": "P. Noval St. near J. Barlin St., Sampaloc, Manila",
-      "nearest_gate": "Gate 7 (P. Noval)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Korean-Style Fried Chicken"],
-      "price_range_php": {
-        "min": 115,
-        "max": 240,
-        "average_meal": 135
-      },
-      "popular_items": [
-        "Jack Daniels Boneless Chicken",
-        "24 Cheddar",
-        "Yangnyeom with Garlic"
-      ],
-      "operating_hours": "10:00 - 23:00 (Daily)",
-      "tags": ["boneless-chicken", "takeout-friendly", "student-favorite"]
-    },
-    {
-      "id": "UST-FS-069",
-      "name": "Bacsilog (P. Noval)",
-      "street_address": "P. Noval St. near Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 8 (P. Noval)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Filipino", "Silog", "Rice Bowls"],
-      "price_range_php": {
-        "min": 80,
-        "max": 140,
-        "average_meal": 105
-      },
-      "popular_items": [
-        "Classic Bacsilog",
-        "Cheesy Bacsilog",
-        "Sisigsilog",
-        "Tapsilog"
-      ],
-      "operating_hours": "08:00 - 22:00 (Daily)",
-      "tags": ["budget", "silog", "quick-bite", "student-staple"]
-    },
-    {
-      "id": "UST-FS-070",
-      "name": "Turks Shawarma (The One)",
-      "street_address": "G/F The One Santo Tomas, España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Middle Eastern-Filipino", "Shawarma"],
-      "price_range_php": {
-        "min": 75,
-        "max": 145,
-        "average_meal": 100
-      },
-      "popular_items": [
-        "Beef Pita Doner",
-        "Chicken Shawarma Rice",
-        "Kebab Wrap"
-      ],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["quick-bite", "takeout-friendly", "closest-to-gate", "budget"]
-    },
-    {
-      "id": "UST-FS-071",
-      "name": "Koomi (Asturias - Dapitan)",
-      "street_address": "Asturias St. near Dapitan St., Sampaloc, Manila",
-      "nearest_gate": "Gate 10 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Yogurt Drinks", "Dessert", "Beverages"],
-      "price_range_php": {
-        "min": 120,
-        "max": 195,
-        "average_meal": 150
-      },
-      "popular_items": [
-        "Stick-On-Me Purple Rice",
-        "Waterberry Wonder",
-        "Banana Dance"
-      ],
-      "operating_hours": "10:00 - 21:30 (Daily)",
-      "tags": ["merienda", "dessert", "refreshing", "takeout-friendly"]
-    },
-    {
-      "id": "UST-FS-072",
-      "name": "Macao Imperial Tea (Dapitan)",
-      "street_address": "Dapitan St. near Antonio St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 2,
-      "cuisine_type": ["Milk Tea", "Cafe", "Beverages"],
-      "price_range_php": {
-        "min": 115,
-        "max": 200,
-        "average_meal": 150
-      },
-      "popular_items": [
-        "Cream Cheese Oreo Milk Tea",
-        "Chestnut Cream",
-        "Black Pearl Milk Tea"
-      ],
-      "operating_hours": "10:00 - 22:00 (Daily)",
-      "tags": ["milk-tea", "air-conditioned", "study-cafe", "hangout"]
-    },
-    {
-      "id": "UST-FS-073",
-      "name": "Gong Cha (The One Santo Tomas)",
-      "street_address": "G/F The One Santo Tomas, España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Milk Tea", "Beverages"],
-      "price_range_php": {
-        "min": 100,
-        "max": 175,
-        "average_meal": 135
-      },
-      "popular_items": [
-        "House Special Wintermelon",
-        "Pearl Milk Tea",
-        "Taro Milk Tea"
-      ],
-      "operating_hours": "09:00 - 21:00 (Daily)",
-      "tags": ["milk-tea", "quick-bite", "closest-to-gate", "merienda"]
-    },
-    {
-      "id": "UST-FS-074",
-      "name": "Dunkin' (España - P. Noval)",
-      "street_address": "España Blvd. cor. P. Noval St., Sampaloc, Manila",
-      "nearest_gate": "Gate 2 (España) / Gate 7 (P. Noval)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Donuts", "Coffee", "Snacks"],
-      "price_range_php": {
-        "min": 50,
-        "max": 150,
-        "average_meal": 95
-      },
-      "popular_items": [
-        "Choco Butternut",
-        "Boston Kreme",
-        "Iced Spanish Latte",
-        "Bunwich"
-      ],
-      "operating_hours": "24 Hours (Daily)",
-      "tags": ["24-hours", "budget", "merienda", "coffee", "closest-to-gate"]
-    },
-    {
-      "id": "UST-FS-075",
-      "name": "7-Eleven (Dapitan - Navarra)",
-      "street_address": "Dapitan St. cor. Navarra St., Sampaloc, Manila",
-      "nearest_gate": "Gate 11 (Dapitan)",
-      "walking_time_minutes": 1,
-      "cuisine_type": ["Convenience Store", "Quick Meals", "Coffee"],
-      "price_range_php": {
-        "min": 45,
-        "max": 120,
-        "average_meal": 75
-      },
-      "popular_items": [
-        "Busog Meals Sisig",
-        "City Blends Iced Coffee",
-        "Baked Mac",
-        "Siopao Asado"
-      ],
-      "operating_hours": "24 Hours (Daily)",
       "tags": [
         "24-hours",
-        "ultra-budget",
-        "quick-bite",
-        "closest-to-gate",
-        "late-night"
-      ]
+        "fast-food",
+        "air-conditioned",
+        "closest-to-gate"
+      ],
+      "image_url": "/images/foodspots/ust-fs-025_jollibee_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-026",
@@ -1510,7 +739,8 @@
         "milk-tea",
         "study-cafe",
         "hangout"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-026_nomu_cafe_ust_dapitan.jpg"
     },
     {
       "id": "UST-FS-027",
@@ -1539,7 +769,8 @@
         "study-cafe",
         "air-conditioned",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-027_manila_cafe.jpg"
     },
     {
       "id": "UST-FS-028",
@@ -1568,7 +799,8 @@
         "merienda",
         "budget",
         "grilled"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-028_mang_larry_s_isawan_fusebox.jpg"
     },
     {
       "id": "UST-FS-029",
@@ -1597,7 +829,8 @@
         "dessert",
         "air-conditioned",
         "hangout"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-029_somedae_cafe.jpg"
     },
     {
       "id": "UST-FS-030",
@@ -1626,7 +859,8 @@
         "budget",
         "savory",
         "rice-meals"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-030_al_jograts.jpg"
     },
     {
       "id": "UST-FS-031",
@@ -1653,7 +887,8 @@
         "ultra-budget",
         "generous-serving",
         "student-staple"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-031_chowpoint.jpg"
     },
     {
       "id": "UST-FS-032",
@@ -1682,7 +917,8 @@
         "japanese",
         "sushi",
         "takeout-friendly"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-032_hadouken.jpg"
     },
     {
       "id": "UST-FS-033",
@@ -1709,7 +945,8 @@
         "wings",
         "comfort-food",
         "student-favorite"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-033_pelis_chicken.jpg"
     },
     {
       "id": "UST-FS-034",
@@ -1736,7 +973,8 @@
         "budget",
         "quick-bite",
         "student-staple"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-034_chiquitos.jpg.jpg"
     },
     {
       "id": "UST-FS-035",
@@ -1764,7 +1002,8 @@
         "ultra-budget",
         "home-cooked",
         "lunch-spot"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-035_enrico_s_carinderia.jpg"
     },
     {
       "id": "UST-FS-036",
@@ -1792,7 +1031,8 @@
         "sizzling",
         "grilled",
         "barkada"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-036_garaje_grill.jpg"
     },
     {
       "id": "UST-FS-037",
@@ -1819,7 +1059,8 @@
         "noodles",
         "warm-meals",
         "rainy-day-favorite"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-037_pho_cafe.jpg"
     },
     {
       "id": "UST-FS-038",
@@ -1847,7 +1088,8 @@
         "unli-rice",
         "budget",
         "generous-serving"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-038_unli_grill_queen.jpg"
     },
     {
       "id": "UST-FS-039",
@@ -1875,7 +1117,8 @@
         "chill-vibe",
         "air-conditioned",
         "bento"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-039_pinoy_bento_cafe.jpg"
     },
     {
       "id": "UST-FS-040",
@@ -1903,7 +1146,8 @@
         "study-cafe",
         "late-night",
         "air-conditioned"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-040_komplex_cafe.jpg"
     },
     {
       "id": "UST-FS-041",
@@ -1930,7 +1174,8 @@
         "coffee",
         "quick-bite",
         "budget-coffee"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-041_cotti_coffee_u_belt.jpg"
     },
     {
       "id": "UST-FS-042",
@@ -1957,7 +1202,8 @@
         "coffee",
         "study-cafe",
         "cozy"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-042_masdan_coffee.jpg"
     },
     {
       "id": "UST-FS-043",
@@ -1985,7 +1231,8 @@
         "study-cafe",
         "wifi",
         "air-conditioned"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-043_calle_cafe_dapitan.jpg"
     },
     {
       "id": "UST-FS-044",
@@ -2013,7 +1260,8 @@
         "all-nighter",
         "study-cafe",
         "wifi"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-044_mad_brews.jpg"
     },
     {
       "id": "UST-FS-045",
@@ -2042,7 +1290,8 @@
         "milk-tea",
         "study-cafe",
         "air-conditioned"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-045_black_scoop_cafe_lacson.jpg"
     },
     {
       "id": "UST-FS-046",
@@ -2071,7 +1320,8 @@
         "aesthetic",
         "hangout",
         "air-conditioned"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-046_chingu_dachi_cafe.jpg"
     },
     {
       "id": "UST-FS-047",
@@ -2099,7 +1349,8 @@
         "merienda",
         "quick-bite",
         "dessert"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-047_botsicake_p_noval.jpg"
     },
     {
       "id": "UST-FS-048",
@@ -2126,7 +1377,8 @@
         "korean-mart",
         "quick-bite",
         "snacks"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-048_daegu_korean_mart.jpg"
     },
     {
       "id": "UST-FS-049",
@@ -2154,7 +1406,8 @@
         "fast-food",
         "air-conditioned",
         "closest-to-gate"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-049_jollibee_dapitan.jpg"
     },
     {
       "id": "UST-FS-050",
@@ -2184,7 +1437,8 @@
         "barkada",
         "live-music",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-050_acustica_bistro_lounge.jpg"
     },
     {
       "id": "UST-FS-051",
@@ -2213,7 +1467,8 @@
         "fast-food",
         "air-conditioned",
         "closest-to-gate"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-051_mcdonald_s_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-052",
@@ -2241,7 +1496,8 @@
         "fast-food",
         "air-conditioned",
         "study-spot"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-052_mcdonald_s_dapitan_lacson.jpg"
     },
     {
       "id": "UST-FS-053",
@@ -2270,7 +1526,8 @@
         "air-conditioned",
         "closest-to-gate",
         "quick-bite"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-053_kfc_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-054",
@@ -2298,7 +1555,8 @@
         "fast-food",
         "air-conditioned",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-054_chowking_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-055",
@@ -2328,7 +1586,8 @@
         "grilled",
         "air-conditioned",
         "generous-serving"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-055_mang_inasal_espana.jpg"
     },
     {
       "id": "UST-FS-056",
@@ -2357,7 +1616,8 @@
         "air-conditioned",
         "closest-to-gate",
         "bento"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-056_tokyo_tokyo_the_one_santo_tomas.jpg"
     },
     {
       "id": "UST-FS-057",
@@ -2386,7 +1646,8 @@
         "air-conditioned",
         "closest-to-gate",
         "quick-bite"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-057_bonchon_chicken_the_one_santo_tomas.jpg"
     },
     {
       "id": "UST-FS-058",
@@ -2416,7 +1677,8 @@
         "air-conditioned",
         "coffee",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-058_starbucks_dapitan_lacson.jpg"
     },
     {
       "id": "UST-FS-059",
@@ -2445,7 +1707,8 @@
         "air-conditioned",
         "coffee",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-059_starbucks_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-060",
@@ -2473,7 +1736,8 @@
         "wifi",
         "air-conditioned",
         "coffee"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-060_bo_s_coffee_dapitan.jpg"
     },
     {
       "id": "UST-FS-061",
@@ -2502,7 +1766,8 @@
         "air-conditioned",
         "coffee",
         "lacson-side"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-061_seattle_s_best_coffee_lacson.jpg"
     },
     {
       "id": "UST-FS-062",
@@ -2532,7 +1797,8 @@
         "air-conditioned",
         "late-night",
         "savory"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-062_army_navy_burger_burrito_lacson.jpg"
     },
     {
       "id": "UST-FS-063",
@@ -2561,7 +1827,8 @@
         "group-sharing",
         "air-conditioned",
         "pizza"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-063_yellow_cab_pizza_co_lacson.jpg"
     },
     {
       "id": "UST-FS-064",
@@ -2590,7 +1857,8 @@
         "group-sharing",
         "air-conditioned",
         "celebration"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-064_shakey_s_pizza_parlor_espana.jpg"
     },
     {
       "id": "UST-FS-065",
@@ -2620,7 +1888,8 @@
         "silog",
         "air-conditioned",
         "comfort-food"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-065_tapa_king_espana.jpg"
     },
     {
       "id": "UST-FS-066",
@@ -2650,7 +1919,8 @@
         "comfort-food",
         "air-conditioned",
         "lacson-side"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-066_pancake_house_lacson.jpg"
     },
     {
       "id": "UST-FS-067",
@@ -2680,7 +1950,8 @@
         "warm-meals",
         "late-night",
         "barkada"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-067_pares_retiro_dapitan.jpg"
     },
     {
       "id": "UST-FS-068",
@@ -2706,7 +1977,8 @@
         "boneless-chicken",
         "takeout-friendly",
         "student-favorite"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-068_24_chicken_p_noval.jpg.jpg"
     },
     {
       "id": "UST-FS-069",
@@ -2736,7 +2008,8 @@
         "silog",
         "quick-bite",
         "student-staple"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-069_bacsilog_p_noval.jpg"
     },
     {
       "id": "UST-FS-070",
@@ -2764,7 +2037,8 @@
         "takeout-friendly",
         "closest-to-gate",
         "budget"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-070_turks_shawarma_the_one.jpg"
     },
     {
       "id": "UST-FS-071",
@@ -2793,7 +2067,8 @@
         "dessert",
         "refreshing",
         "takeout-friendly"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-071_koomi_asturias_dapitan.jpg"
     },
     {
       "id": "UST-FS-072",
@@ -2822,7 +2097,8 @@
         "air-conditioned",
         "study-cafe",
         "hangout"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-072_macao_imperial_tea_dapitan.jpg"
     },
     {
       "id": "UST-FS-073",
@@ -2850,7 +2126,8 @@
         "quick-bite",
         "closest-to-gate",
         "merienda"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-073_gong_cha_the_one_santo_tomas.jpg"
     },
     {
       "id": "UST-FS-074",
@@ -2881,7 +2158,8 @@
         "merienda",
         "coffee",
         "closest-to-gate"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-074_dunkin_espana_p_noval.jpg"
     },
     {
       "id": "UST-FS-075",
@@ -2912,7 +2190,4726 @@
         "quick-bite",
         "closest-to-gate",
         "late-night"
-      ]
+      ],
+      "image_url": "/images/foodspots/ust-fs-075_7_eleven_dapitan_navarra.jpg"
+    },
+    {
+      "id": "UST-FS-076",
+      "name": "Army Navy",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Classic Burger",
+        "Steak Burrito & Freedom Fries"
+      ],
+      "operating_hours": "24 Hours (Daily)",
+      "tags": [
+        "osm-verified",
+        "24-hours"
+      ],
+      "image_url": "/images/foodspots/ust-fs-062_army_navy_burger_burrito_lacson.jpg"
+    },
+    {
+      "id": "UST-FS-077",
+      "name": "Boulangerie 22",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Artisan Cakes & Pastries",
+        "Freshly Baked Bread"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/bakery_dessert_3.jpg"
+    },
+    {
+      "id": "UST-FS-078",
+      "name": "Good Munch",
+      "street_address": "V. Concepcion Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Chicken",
+        "Fish"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-079",
+      "name": "John Ken's Tapsilogan",
+      "street_address": "1418 Laon Laan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-080",
+      "name": "Mama Tupin",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-081",
+      "name": "PapJap",
+      "street_address": "Near Dapitan Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Japanese"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Savory Beef Gyudon Bowl",
+        "Miso Soup"
+      ],
+      "operating_hours": "24 Hours (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/japanese_3.jpg"
+    },
+    {
+      "id": "UST-FS-082",
+      "name": "Ricing Star",
+      "street_address": "V. Concepcion Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Asian"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-083",
+      "name": "Royaltea",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-084",
+      "name": "SamgyupSalamat",
+      "street_address": "Asturias Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Korean",
+        "Asian"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Cheesy Tteokbokki & Kimchi",
+        "Korean Rice Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/korean_2.jpg"
+    },
+    {
+      "id": "UST-FS-085",
+      "name": "Starr's Famous Shakes",
+      "street_address": "Laon Laan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Creamy Fruit Shake & Smoothie",
+        "Refreshing Pearl Cooler"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_3.jpg"
+    },
+    {
+      "id": "UST-FS-086",
+      "name": "Tapsi resto",
+      "street_address": "Near Dapitan Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-087",
+      "name": "TORI BOX",
+      "street_address": "V. Concepcion Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Japanese"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Authentic Osaka Takoyaki",
+        "Teriyaki Rice Bowl"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/japanese_2.jpg"
+    },
+    {
+      "id": "UST-FS-088",
+      "name": "Wendy's",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Burger"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_1.jpg"
+    },
+    {
+      "id": "UST-FS-089",
+      "name": "Chooks To Go",
+      "street_address": "Alfredo Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Chicken"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Oven-Roasted Manok & Liempo",
+        "Atchara & Java Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_3.jpg"
+    },
+    {
+      "id": "UST-FS-090",
+      "name": "KFC",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Chicken"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Original Recipe Chicken Meal",
+        "Zinger Burger & Mash"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-053_kfc_espana_p_noval.jpg"
+    },
+    {
+      "id": "UST-FS-091",
+      "name": "Kkulhyanggi",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Korean",
+        "Asian"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Dolsot Bibimbap Rice Bowl",
+        "Korean BBQ & Banchan"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/korean_1.jpg"
+    },
+    {
+      "id": "UST-FS-092",
+      "name": "MaiCafe",
+      "street_address": "Gelinos Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Coffee Shop",
+        "Pasta",
+        "Japanese",
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_2.jpg"
+    },
+    {
+      "id": "UST-FS-093",
+      "name": "Mang Inasal",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Filipino",
+        "Chicken",
+        "Barbecue",
+        "Fish"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Chicken Inasal Paa/Pecho",
+        "Extra Creamy Halo-Halo"
+      ],
+      "operating_hours": "Mo-Su 10:00-22:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-055_mang_inasal_espana.jpg"
+    },
+    {
+      "id": "UST-FS-094",
+      "name": "Purple TigerX Cafe",
+      "street_address": "1227 Gelinos Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_4.jpg"
+    },
+    {
+      "id": "UST-FS-095",
+      "name": "Starbuck's Coffee",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Iced Caramel Macchiato",
+        "Java Chip Frappuccino"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/foodspots/ust-fs-058_starbucks_dapitan_lacson.jpg"
+    },
+    {
+      "id": "UST-FS-096",
+      "name": "Madbrews",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Spanish Latte",
+        "Salted Caramel Cold Brew"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/foodspots/ust-fs-044_mad_brews.jpg"
+    },
+    {
+      "id": "UST-FS-097",
+      "name": "Serenitea",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Tea"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_1.jpg"
+    },
+    {
+      "id": "UST-FS-098",
+      "name": "Vera Cafe",
+      "street_address": "Gelinos Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "11:00-24:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-099",
+      "name": "Chowking",
+      "street_address": "Laon Laan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Chinese",
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Pork Chao Fan w/ Siomai",
+        "Chinese-Style Fried Chicken"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-054_chowking_espana_p_noval.jpg"
+    },
+    {
+      "id": "UST-FS-100",
+      "name": "Donna's Tapsilugan",
+      "street_address": "Bambang Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-101",
+      "name": "Noodle King",
+      "street_address": "Dimasalang Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Special Stir-Fried Pancit",
+        "Lumpia & Noodle Platter"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_1.jpg"
+    },
+    {
+      "id": "UST-FS-102",
+      "name": "Spotlight restobar",
+      "street_address": "Near Dapitan Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-103",
+      "name": "Lola Gening's Kitchen",
+      "street_address": "1614 San Lazaro Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Asian",
+        "Chicken",
+        "International"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-104",
+      "name": "Mang Inasal",
+      "street_address": "Rizal Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 11 (Dapitan)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Barbecue"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Chicken Inasal Paa/Pecho",
+        "Extra Creamy Halo-Halo"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-055_mang_inasal_espana.jpg"
+    },
+    {
+      "id": "UST-FS-105",
+      "name": "Breeze resto bar",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-106",
+      "name": "Domino's",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_3.jpg"
+    },
+    {
+      "id": "UST-FS-107",
+      "name": "Goldilocks",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Artisan Cakes & Pastries",
+        "Freshly Baked Bread"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/bakery_dessert_3.jpg"
+    },
+    {
+      "id": "UST-FS-108",
+      "name": "Pancake House",
+      "street_address": "España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Pan Chicken",
+        "Golden Buttermilk Pancakes"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-066_pancake_house_lacson.jpg"
+    },
+    {
+      "id": "UST-FS-109",
+      "name": "Smynoshery",
+      "street_address": "863 Galicia Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Iced Spanish Latte",
+        "Caramel Macchiato"
+      ],
+      "operating_hours": "Mo-Su 10:30-22:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_1.jpg"
+    },
+    {
+      "id": "UST-FS-110",
+      "name": "Subway",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Sandwich"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Roasted Chicken Sub Sandwich",
+        "Freshly Baked Cookies"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_2.jpg"
+    },
+    {
+      "id": "UST-FS-111",
+      "name": "ZUS Coffee",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_2.jpg"
+    },
+    {
+      "id": "UST-FS-112",
+      "name": "Amo Yamie Crib",
+      "street_address": "3rd/F Padre Noval Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Coffee Shop",
+        "Pizza",
+        "Pasta",
+        "Burger"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "Mo-Su 9:00-21:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "wifi"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-113",
+      "name": "Calda Pizza",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_3.jpg"
+    },
+    {
+      "id": "UST-FS-114",
+      "name": "Calle Cafe by Don Gabriel",
+      "street_address": "Padre Noval Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Calle Signature Iced Latte",
+        "Creamy Carbonara"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "wifi"
+      ],
+      "image_url": "/images/foodspots/ust-fs-043_calle_cafe_dapitan.jpg"
+    },
+    {
+      "id": "UST-FS-115",
+      "name": "Tori Box",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Authentic Osaka Takoyaki",
+        "Teriyaki Rice Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/japanese_2.jpg"
+    },
+    {
+      "id": "UST-FS-116",
+      "name": "Tsubaki-Ya",
+      "street_address": "S. H. Loyola Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Authentic Osaka Takoyaki",
+        "Teriyaki Rice Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/japanese_2.jpg"
+    },
+    {
+      "id": "UST-FS-117",
+      "name": "Coffee Project",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "Mo-Su 07:00-22:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "wifi"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-118",
+      "name": "Sabaw Manila",
+      "street_address": "S. H. Loyola Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Hot Beef Mami & Bone Broth",
+        "Beef Pares Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_2.jpg"
+    },
+    {
+      "id": "UST-FS-119",
+      "name": "Sumu Cafe & Creative Space",
+      "street_address": "8010 España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Coffee Shop",
+        "Pastry"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "Mo-Su 09:00-03:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "wifi",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-120",
+      "name": "AJIE'S Kitchennette",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-121",
+      "name": "Angel's Pizza",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_1.jpg"
+    },
+    {
+      "id": "UST-FS-122",
+      "name": "Chicboy",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Chicken"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Oven-Roasted Manok & Liempo",
+        "Atchara & Java Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_3.jpg"
+    },
+    {
+      "id": "UST-FS-123",
+      "name": "Chicken Corner",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Fried Chicken & Gravy Rice",
+        "Buttered Corn Side"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_1.jpg"
+    },
+    {
+      "id": "UST-FS-124",
+      "name": "DCream",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-125",
+      "name": "Incredibowl",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-126",
+      "name": "Johnken Food House",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-127",
+      "name": "Lola Nena's",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Regional",
+        "Pichi Pichi",
+        "Donuts",
+        "Noodles"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Triple Cheese Donuts & Pichi-Pichi",
+        "Toasted Siopao"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/bakery_dessert_3.jpg"
+    },
+    {
+      "id": "UST-FS-128",
+      "name": "Resto 1",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-129",
+      "name": "The Wicked Waffle",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Loaded Belgian Waffle",
+        "Handcrafted Iced Coffee"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/bakery_dessert_1.jpg"
+    },
+    {
+      "id": "UST-FS-130",
+      "name": "Troika Reston",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-131",
+      "name": "Baliwag",
+      "street_address": "Lerma Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Barbecue",
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Oven-Roasted Manok & Liempo",
+        "Atchara & Java Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/chicken_3.jpg"
+    },
+    {
+      "id": "UST-FS-132",
+      "name": "Chef-O",
+      "street_address": "895 P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Italian"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Creamy Carbonara Pasta",
+        "Toasted Garlic Bread"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_2.jpg"
+    },
+    {
+      "id": "UST-FS-133",
+      "name": "Coffee Studio",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-134",
+      "name": "Lugawan ni Carlos",
+      "street_address": "869 P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Special Beef Goto & Lugaw",
+        "Tokwa't Baboy"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_3.jpg"
+    },
+    {
+      "id": "UST-FS-135",
+      "name": "Greenwich",
+      "street_address": "España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "Mo-Su,PH 10:00-21:00",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_3.jpg"
+    },
+    {
+      "id": "UST-FS-136",
+      "name": "Madbrews",
+      "street_address": "P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Spanish Latte",
+        "Salted Caramel Cold Brew"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/foodspots/ust-fs-044_mad_brews.jpg"
+    },
+    {
+      "id": "UST-FS-137",
+      "name": "Markie and L.A. Pansit Cabagan",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Special Stir-Fried Pancit",
+        "Lumpia & Noodle Platter"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_1.jpg"
+    },
+    {
+      "id": "UST-FS-138",
+      "name": "Momiji",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Savory Beef Gyudon Bowl",
+        "Miso Soup"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/japanese_3.jpg"
+    },
+    {
+      "id": "UST-FS-139",
+      "name": "PACS",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-140",
+      "name": "Raloy's",
+      "street_address": "P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-141",
+      "name": "Savory Bustillos",
+      "street_address": "M. Earnshaw Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Chinese",
+        "Chicken",
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Crispy Fried Chicken & Gravy Rice",
+        "Buttered Corn Side"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/chicken_1.jpg"
+    },
+    {
+      "id": "UST-FS-142",
+      "name": "Steak Station",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Sizzling Burger Steak & Gravy",
+        "Grilled Porkchop Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_3.jpg"
+    },
+    {
+      "id": "UST-FS-143",
+      "name": "Tianlala",
+      "street_address": "España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Juice"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Creamy Fruit Shake & Smoothie",
+        "Refreshing Pearl Cooler"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/milktea_3.jpg"
+    },
+    {
+      "id": "UST-FS-144",
+      "name": "Visayan's Pride Eatery",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-145",
+      "name": "Andrew's Canteen",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-146",
+      "name": "Bookafe",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-147",
+      "name": "Calle Cafe",
+      "street_address": "Nicanor Reyes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Calle Signature Iced Latte",
+        "Creamy Carbonara"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/foodspots/ust-fs-043_calle_cafe_dapitan.jpg"
+    },
+    {
+      "id": "UST-FS-148",
+      "name": "Cargen's Canteen",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-149",
+      "name": "Coffee Perk",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_2.jpg"
+    },
+    {
+      "id": "UST-FS-150",
+      "name": "CRS Fastfood",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Grilled"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Charcoal Grilled Pork & Chicken",
+        "Java Rice Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-151",
+      "name": "D'Urban Cafe",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Iced Spanish Latte",
+        "Caramel Macchiato"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_1.jpg"
+    },
+    {
+      "id": "UST-FS-152",
+      "name": "Dimsum Treats",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Special Pork Siomai w/ Quail Egg",
+        "Yangchow Fried Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-002_dimsum_treats_juaning.jpg"
+    },
+    {
+      "id": "UST-FS-153",
+      "name": "Frappeetea",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-154",
+      "name": "Hepa Lane",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Food Court",
+        "Multi-Cuisine"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-155",
+      "name": "Hoppers",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-156",
+      "name": "It's Caffeine",
+      "street_address": "Nicanor Reyes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-157",
+      "name": "Mack's seyer Cuisine",
+      "street_address": "P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-158",
+      "name": "TAMbayan",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-159",
+      "name": "Teka Muna Diner",
+      "street_address": "692 Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Grilled"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Charcoal Grilled Pork & Chicken",
+        "Java Rice Meal"
+      ],
+      "operating_hours": "Mo-Su 09:00-24:00",
+      "tags": [
+        "osm-verified",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-160",
+      "name": "Tomoro Coffee",
+      "street_address": "Nicanor Reyes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "Mo-Sa 07:00-23:00; Su 07:00-22:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-161",
+      "name": "YoWell",
+      "street_address": "Nicanor Reyes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Juice"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Creamy Fruit Shake & Smoothie",
+        "Refreshing Pearl Cooler"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/milktea_3.jpg"
+    },
+    {
+      "id": "UST-FS-162",
+      "name": "24 Chicken",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Jack Daniels Boneless Chicken",
+        "Yangnyeom Fillet Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-014_24_chicken_dapitan.jpg"
+    },
+    {
+      "id": "UST-FS-163",
+      "name": "BJM Eatery",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-164",
+      "name": "Chinito Grilled Burgers",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Burger"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_3.jpg"
+    },
+    {
+      "id": "UST-FS-165",
+      "name": "D'Cream",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Milk Tea"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_1.jpg"
+    },
+    {
+      "id": "UST-FS-166",
+      "name": "D'Cream",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-167",
+      "name": "Dad's Lutong Bahay",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-168",
+      "name": "Dim Sum Treats",
+      "street_address": "816 R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Special Pork Siomai w/ Quail Egg",
+        "Yangchow Fried Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-002_dimsum_treats_juaning.jpg"
+    },
+    {
+      "id": "UST-FS-169",
+      "name": "Estee's Lutong Bahay",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-170",
+      "name": "Food Tree Express",
+      "street_address": "S. H. Loyola Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-171",
+      "name": "Frappeetea",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-172",
+      "name": "Marshal Eatery",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-173",
+      "name": "Milk & Butter Food House",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-174",
+      "name": "Mineski Infinity",
+      "street_address": "Dalupan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-175",
+      "name": "Mister Biryani",
+      "street_address": "M. Earnshaw Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Middle Eastern"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Spiced Chicken Biryani",
+        "Beef Shawarma Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_2.jpg"
+    },
+    {
+      "id": "UST-FS-176",
+      "name": "Obscure Cafe",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "Mo-Sa 06:00-24:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-177",
+      "name": "Pobi",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Korean"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Yangnyeom Korean Fried Chicken",
+        "Steamed Rice & Side Dishes"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/korean_3.jpg"
+    },
+    {
+      "id": "UST-FS-178",
+      "name": "Public Food Hub",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-179",
+      "name": "Rice in a Box",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-180",
+      "name": "ZAGU",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Fruit Shake & Smoothie",
+        "Refreshing Pearl Cooler"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_3.jpg"
+    },
+    {
+      "id": "UST-FS-181",
+      "name": "Delichows",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 8,
+      "cuisine_type": [
+        "Chicken",
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Fried Chicken & Gravy Rice",
+        "Buttered Corn Side"
+      ],
+      "operating_hours": "Mo-Sa 08:00-18:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_1.jpg"
+    },
+    {
+      "id": "UST-FS-182",
+      "name": "Infinitea",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 8,
+      "cuisine_type": [
+        "Juice"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-183",
+      "name": "Master Siomai",
+      "street_address": "J. Figueras Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 8,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Steamed Pork & Sharksfin Siomai",
+        "Chilled Gulaman"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/chinese_dimsum_1.jpg"
+    },
+    {
+      "id": "UST-FS-184",
+      "name": "Chick Chicken",
+      "street_address": "C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Fried Chicken"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Crispy Fried Chicken & Gravy Rice",
+        "Buttered Corn Side"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_1.jpg"
+    },
+    {
+      "id": "UST-FS-185",
+      "name": "Dimsum Treats",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Dumplings"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Special Pork Siomai w/ Quail Egg",
+        "Yangchow Fried Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-002_dimsum_treats_juaning.jpg"
+    },
+    {
+      "id": "UST-FS-186",
+      "name": "Soy & Bean",
+      "street_address": "J. Figueras Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Chilled Soy Milk & Classic Taho",
+        "Brown Sugar Boba"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/milktea_1.jpg"
+    },
+    {
+      "id": "UST-FS-187",
+      "name": "U MÊ KAPE",
+      "street_address": "1985 C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Vietnamese",
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "24 Hours (Daily)",
+      "tags": [
+        "osm-verified",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-188",
+      "name": "Tap and Chop",
+      "street_address": "Near España Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 2 (España)",
+      "walking_time_minutes": 12,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-189",
+      "name": "Pizza Hut",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_1.jpg"
+    },
+    {
+      "id": "UST-FS-190",
+      "name": "Redbuck's",
+      "street_address": "Dos Castillas Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Coffee Shop",
+        "Pizza",
+        "American"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_4.jpg"
+    },
+    {
+      "id": "UST-FS-191",
+      "name": "0402 Coffee",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-192",
+      "name": "Big Guys",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_1.jpg"
+    },
+    {
+      "id": "UST-FS-193",
+      "name": "Jacko's Burger Bar",
+      "street_address": "Dos Castillas Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "Mo-Su 11:30-22:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_3.jpg"
+    },
+    {
+      "id": "UST-FS-194",
+      "name": "The Coffee Bean & Tea Leaf",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-195",
+      "name": "Yellow Cab Pizza",
+      "street_address": "España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "New York's Finest Pizza",
+        "Charlie Chan Chicken Pasta"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-063_yellow_cab_pizza_co_lacson.jpg"
+    },
+    {
+      "id": "UST-FS-196",
+      "name": "Zus Coffee",
+      "street_address": "A. H. Lacson Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_2.jpg"
+    },
+    {
+      "id": "UST-FS-197",
+      "name": "BigBrew Dapitan",
+      "street_address": "Carola Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Bubble Tea"
+      ],
+      "price_range_php": {
+        "min": 70,
+        "max": 165,
+        "average_meal": 110
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_2.jpg"
+    },
+    {
+      "id": "UST-FS-198",
+      "name": "Callows Burger",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "Mo-Sa 10:00-22:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_1.jpg"
+    },
+    {
+      "id": "UST-FS-199",
+      "name": "Hashi Donburi",
+      "street_address": "Dapitan Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Japanese"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Savory Beef Gyudon Donburi",
+        "Miso Soup"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/japanese_3.jpg"
+    },
+    {
+      "id": "UST-FS-200",
+      "name": "Lucky 8 Garden Bistro",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-201",
+      "name": "Mang Inasal",
+      "street_address": "España Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Barbecue"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Chicken Inasal Paa/Pecho",
+        "Extra Creamy Halo-Halo"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/foodspots/ust-fs-055_mang_inasal_espana.jpg"
+    },
+    {
+      "id": "UST-FS-202",
+      "name": "Pares Laksa-Mami House",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Hot Beef Mami & Bone Broth",
+        "Beef Pares Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_2.jpg"
+    },
+    {
+      "id": "UST-FS-203",
+      "name": "Pong's Ihaw Ihaw",
+      "street_address": "Carola Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Regional",
+        "Street Food"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Charcoal Pork BBQ Skewers",
+        "Inihaw na Liempo Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-204",
+      "name": "Tapa Supreme",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-205",
+      "name": "Cristopiy",
+      "street_address": "1100 R. S. Cristobal Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "American"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Diner Cheeseburger & Fries",
+        "All-Day Breakfast Plate"
+      ],
+      "operating_hours": "Mo-Su 12:00-23:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_3.jpg"
+    },
+    {
+      "id": "UST-FS-206",
+      "name": "Floticafe",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-207",
+      "name": "Tres-e Eatery",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "Mo-Su 10:00-22:00",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-208",
+      "name": "Wings Manila",
+      "street_address": "Near Lacson Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 6 (Lacson)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Crispy Flavored Chicken Wings",
+        "Garlic Parmesan Dip & Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_2.jpg"
+    },
+    {
+      "id": "UST-FS-209",
+      "name": "Aiden Eatery",
+      "street_address": "G/F/F J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-210",
+      "name": "Chun Chon Restaurant",
+      "street_address": "1139 G. Tolentino Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Cheesy Tteokbokki & Kimchi",
+        "Korean Rice Bowl"
+      ],
+      "operating_hours": "10:00-01:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/korean_2.jpg"
+    },
+    {
+      "id": "UST-FS-211",
+      "name": "Coffeepages",
+      "street_address": "G/F/F 1233 J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_4.jpg"
+    },
+    {
+      "id": "UST-FS-212",
+      "name": "Darling's Canteen",
+      "street_address": "J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-213",
+      "name": "Duke's Castle Cafe",
+      "street_address": "Padre Campa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Handcrafted Café Latte",
+        "Fresh Espresso & Pastry"
+      ],
+      "operating_hours": "Mo-Fr 10:00-00:00;Sa-Su 10:00-22:00",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_2.jpg"
+    },
+    {
+      "id": "UST-FS-214",
+      "name": "Food Truck Manila",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_3.jpg"
+    },
+    {
+      "id": "UST-FS-215",
+      "name": "Hidden Hatch Hookah Bar & Cafe",
+      "street_address": "1075 Padre Campa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Asian",
+        "Pasta"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "Mo-Sa 13:00-1:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-216",
+      "name": "John Allen's Eatery",
+      "street_address": "J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Regional"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-217",
+      "name": "Nimbus Coffee",
+      "street_address": "G/F/F J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-218",
+      "name": "Tiger Winx",
+      "street_address": "G/F/F J. Barlin Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Wings"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Parmesan Garlic Wings",
+        "Honey Sriracha Wings"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/foodspots/ust-fs-006_tiger_winx.jpg"
+    },
+    {
+      "id": "UST-FS-219",
+      "name": "Yvan Navy",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 1,
+      "cuisine_type": [
+        "Burger"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_1.jpg"
+    },
+    {
+      "id": "UST-FS-220",
+      "name": "45 Burger",
+      "street_address": "Padre Noval Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Diner",
+        "Breakfast",
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "Mo-Su 11:00-20:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_1.jpg"
+    },
+    {
+      "id": "UST-FS-221",
+      "name": "Cafe Khivan",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-222",
+      "name": "Dakasi",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Signature Pearl Milk Tea",
+        "Wintermelon Cream Cheese"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/milktea_1.jpg"
+    },
+    {
+      "id": "UST-FS-223",
+      "name": "Ichiro",
+      "street_address": "Padre Noval Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Crispy Pork Katsudon Set",
+        "Shredded Cabbage & Miso"
+      ],
+      "operating_hours": "Mo-Su 09:00-23:00",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/japanese_1.jpg"
+    },
+    {
+      "id": "UST-FS-224",
+      "name": "Ihawan ni Neneng B",
+      "street_address": "G. Tolentino Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 2,
+      "cuisine_type": [
+        "Barbecue",
+        "Chicken"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Charcoal Pork BBQ Skewers",
+        "Inihaw na Liempo Meal"
+      ],
+      "operating_hours": "Mo-Su 12:00-24:00",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-225",
+      "name": "Fusion Alley Food Park",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Food Court",
+        "Multi-Cuisine"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "Mo-Su 16:00-24:00",
+      "tags": [
+        "osm-verified",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-226",
+      "name": "Mood & Coffee",
+      "street_address": "2/F/F 981 Padre Noval Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Coffee Shop"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Sea Salt Cold Brew Coffee",
+        "Iced Americano"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_3.jpg"
+    },
+    {
+      "id": "UST-FS-227",
+      "name": "Wing Vibe",
+      "street_address": "I. Delos Reyes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 3,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Crispy Flavored Chicken Wings",
+        "Garlic Parmesan Dip & Rice"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chicken_2.jpg"
+    },
+    {
+      "id": "UST-FS-228",
+      "name": "Angel's Burger",
+      "street_address": "Felix Huertas Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Burger"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Grilled Cheeseburger & Fries",
+        "Double Smash Burger"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly"
+      ],
+      "image_url": "/images/cuisines/burger_fastfood_1.jpg"
+    },
+    {
+      "id": "UST-FS-229",
+      "name": "Brewing beyond coffee",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-230",
+      "name": "Chades Tapsilog",
+      "street_address": "Remigio Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-231",
+      "name": "Mr. Wok",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Wok-Fried Chao Fan Rice Bowl",
+        "Dimsum Topping"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/chinese_dimsum_2.jpg"
+    },
+    {
+      "id": "UST-FS-232",
+      "name": "The Hashery",
+      "street_address": "P. Paredes Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 4,
+      "cuisine_type": [
+        "Pasta",
+        "Chicken",
+        "Fish",
+        "Vietnamese"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Creamy Carbonara Pasta",
+        "Toasted Garlic Bread"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_2.jpg"
+    },
+    {
+      "id": "UST-FS-233",
+      "name": "BRO Sizzling Hauz",
+      "street_address": "Lerma Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Sizzling Burger Steak & Gravy",
+        "Grilled Porkchop Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_3.jpg"
+    },
+    {
+      "id": "UST-FS-234",
+      "name": "Churros House",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Cinnamon Churros & Chocolate Dip",
+        "Iced Spanish Latte"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/bakery_dessert_2.jpg"
+    },
+    {
+      "id": "UST-FS-235",
+      "name": "Icyt Food Haus (Lutong Bahay)",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-236",
+      "name": "Lola Ely's",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig Meal",
+        "Lutong-Bahay Rice Plate"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-237",
+      "name": "Mae~San",
+      "street_address": "0 Fugoso Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Classic Chicken & Pork Adobo",
+        "Steamed Rice & Soup"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-238",
+      "name": "Makougo",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-239",
+      "name": "McCoy's Grill",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Charcoal Pork BBQ Skewers",
+        "Inihaw na Liempo Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-240",
+      "name": "Nitz Restaurant",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 5,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-241",
+      "name": "Barok's Ihawan",
+      "street_address": "Manila 0 Oroquieta Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Charcoal Pork BBQ Skewers",
+        "Inihaw na Liempo Meal"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_1.jpg"
+    },
+    {
+      "id": "UST-FS-242",
+      "name": "Cafe Alfredo",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-243",
+      "name": "First 5 Food House",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-244",
+      "name": "Joy's PorkChopan",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Golden Porkchop w/ Rice",
+        "Gravy Sizzling Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/grill_shawarma_3.jpg"
+    },
+    {
+      "id": "UST-FS-245",
+      "name": "Nitz Fast food",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Crispy Lechon Kawali Meal",
+        "Pinoy Lutong-Bahay"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_3.jpg"
+    },
+    {
+      "id": "UST-FS-246",
+      "name": "Sisig Express",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig w/ Egg",
+        "Garlic Rice Meal"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-247",
+      "name": "Tapsilogan ni Mama Leng",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Tapsilog",
+        "Porksilog w/ Garlic Rice"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-248",
+      "name": "Tita Bey's",
+      "street_address": "R. Papa Street, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 6,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Rich Peanut Kare-Kare & Rice",
+        "Home-Cooked Filipino Ulam"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-249",
+      "name": "FEU Food Court",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-250",
+      "name": "NRH Cafeteria",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_5.jpg"
+    },
+    {
+      "id": "UST-FS-251",
+      "name": "Tayuman",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 7,
+      "cuisine_type": [
+        "Food Court",
+        "Multi-Cuisine"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-252",
+      "name": "EB Cafeteria",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 8,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Budget Student Rice Meal",
+        "Home-Cooked Filipino Viands"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_2.jpg"
+    },
+    {
+      "id": "UST-FS-253",
+      "name": "Bulalo World",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Hot Beef Mami & Bone Broth",
+        "Beef Pares Bowl"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_2.jpg"
+    },
+    {
+      "id": "UST-FS-254",
+      "name": "Caffeena",
+      "street_address": "C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Iced Spanish Latte",
+        "Caramel Macchiato"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_1.jpg"
+    },
+    {
+      "id": "UST-FS-255",
+      "name": "Goto Beef Beep",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Special Beef Goto & Lugaw",
+        "Tokwa't Baboy"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/noodles_soup_3.jpg"
+    },
+    {
+      "id": "UST-FS-256",
+      "name": "Janine Eatery",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Fast Food",
+        "Quick Meals"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "All-Day Silog Rice Meal",
+        "Fried Egg & Sinangag"
+      ],
+      "operating_hours": "07:00 - 23:00 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/cuisines/filipino_4.jpg"
+    },
+    {
+      "id": "UST-FS-257",
+      "name": "Kalinaw Coffee Co.",
+      "street_address": "C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Cafe",
+        "Coffee"
+      ],
+      "price_range_php": {
+        "min": 110,
+        "max": 240,
+        "average_meal": 160
+      },
+      "popular_items": [
+        "Creamy Café Cappuccino",
+        "Freshly Baked Pastries"
+      ],
+      "operating_hours": "09:00 - 22:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "study-cafe"
+      ],
+      "image_url": "/images/cuisines/coffee_cafe_5.jpg"
+    },
+    {
+      "id": "UST-FS-258",
+      "name": "King Sisig",
+      "street_address": "Near P. Noval Perimeter, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Filipino",
+        "Casual Dining"
+      ],
+      "price_range_php": {
+        "min": 95,
+        "max": 215,
+        "average_meal": 145
+      },
+      "popular_items": [
+        "Sizzling Pork Sisig w/ Egg",
+        "Garlic Rice Meal"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/filipino_1.jpg"
+    },
+    {
+      "id": "UST-FS-259",
+      "name": "Pares Retiro",
+      "street_address": "C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Filipino"
+      ],
+      "price_range_php": {
+        "min": 60,
+        "max": 135,
+        "average_meal": 90
+      },
+      "popular_items": [
+        "Classic Beef Pares w/ Garlic Rice",
+        "Sizzling Sisig"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified",
+        "budget"
+      ],
+      "image_url": "/images/foodspots/ust-fs-067_pares_retiro_dapitan.jpg"
+    },
+    {
+      "id": "UST-FS-260",
+      "name": "Pizza Hut",
+      "street_address": "Manila 0 C. M. Recto Avenue, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 9,
+      "cuisine_type": [
+        "Pizza"
+      ],
+      "price_range_php": {
+        "min": 140,
+        "max": 295,
+        "average_meal": 195
+      },
+      "popular_items": [
+        "Freshly Baked Overload Pizza",
+        "Cheesy Garlic Bread"
+      ],
+      "operating_hours": "09:00 - 21:30 (Daily)",
+      "tags": [
+        "osm-verified"
+      ],
+      "image_url": "/images/cuisines/pizza_pasta_1.jpg"
+    },
+    {
+      "id": "UST-FS-261",
+      "name": "Andok's",
+      "street_address": "706 Quezon Boulevard, Sampaloc, Manila",
+      "nearest_gate": "Gate 7 (P. Noval)",
+      "walking_time_minutes": 10,
+      "cuisine_type": [
+        "Chicken"
+      ],
+      "price_range_php": {
+        "min": 85,
+        "max": 205,
+        "average_meal": 135
+      },
+      "popular_items": [
+        "Oven-Roasted Manok & Liempo",
+        "Atchara & Java Rice"
+      ],
+      "operating_hours": "24 Hours (Daily)",
+      "tags": [
+        "osm-verified",
+        "takeout-friendly",
+        "24-hours"
+      ],
+      "image_url": "/images/cuisines/chicken_3.jpg"
     }
   ]
 }
