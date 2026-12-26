@@ -191,6 +191,6 @@ tinider-web/
 
 ### Authors & License
 
-- **Web PWA Migration & Lead / CRUD:** Antonio III Buenafe ([GitHub](https://github.com/anton-buen) | [LinkedIn](https://www.linkedin.com/in/antonio-buenafe))
+- **Web PWA Migration & Lead / CRUD:** Antonio III Buenafe ([GitHub](https://github.com/anton-buen) | [LinkedIn](https://www.linkedin.com/in/antonbuenafe))
 - **Original Flutter/Firebase `v1.2` Team (ICS26011.3CSC — Group 1):** Antonio III Buenafe (Lead / PM) · Dwayne Anthony Ilano (Frontend) · Marc Stephen Pangan (Backend & Logic) · Juan Miguel Quilantang (UI/UX) · Jan Enzo Bactad (QA & Testing)
 - **License:** Distributed under the [MIT License](https://opensource.org/licenses/MIT).
